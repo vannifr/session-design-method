@@ -28,7 +28,7 @@ A change to a locked file (including `spec/SPEC.md`) goes in its own commit seri
 2. Run `node scripts/must-fail.js` and `node --test conformance/`.
 3. Refresh the lock with `node scripts/lock-check.js --write` and commit only `conformance/LOCK`, as the last commit.
 
-`node scripts/lock-check.js --history` fails when a commit after the baseline changes both locked files and `src/`, or changes `conformance/LOCK` together with anything else. This keeps the tests from being edited in the same commit as the code they judge.
+`node scripts/lock-check.js --history --baseline $(git rev-list --max-parents=0 HEAD)` (the root commit of this history; the built-in default baseline predates it) fails when a commit after the baseline changes both locked files and `src/`, or changes `conformance/LOCK` together with anything else. This keeps the tests from being edited in the same commit as the code they judge.
 
 ## Checks before a commit
 
