@@ -31,6 +31,20 @@
       "verdict": "pass",
       "sha": "f38e1d20dfd862b37aca86852a72a8708f138928",
       "note": "superseded: reviewed an earlier sha, or a sha from the earlier private history; does not count for the release gate"
+    },
+    {
+      "family": "fable",
+      "reviewer": "general-purpose (model fable)",
+      "report": "release/evidence/review-fable-8.md",
+      "verdict": "pass",
+      "sha": "ddd7fca2f776a1e61a1b3bd60e732d4e176687b8"
+    },
+    {
+      "family": "kimi-k3.1-pro",
+      "reviewer": "opencode run (opencode Go)",
+      "report": "release/evidence/review-second-9.md",
+      "verdict": "pass",
+      "sha": "ddd7fca2f776a1e61a1b3bd60e732d4e176687b8"
     }
   ]
 }
