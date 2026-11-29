@@ -13,5 +13,10 @@
     "by": "vannifr",
     "date": "2026-11-02",
     "note": "Demo README before/after read through and understood by the author."
+  },
+  "irreversible-confirmation": {
+    "by": "vannifr",
+    "date": "2026-11-29",
+    "note": "Explicit yes from the maintainer to make the repository public and to tag v0.1.0, given after the file list, the removal of internal files and the review results were shown."
   }
 }
