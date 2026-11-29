@@ -35,7 +35,7 @@ jobs:
       - run: npm ci
       - run: npm run gates
       - run: npm run build
-      - run: node scripts/sbom.js dist/sbom.cdx.json --omit-dev
+      - run: node scripts/sbom.js dist/sbom.cdx.json
       - name: changelog excerpt
         run: node scripts/changelog-excerpt.js "${GITHUB_REF_NAME#v}" > dist/CHANGELOG-excerpt.md
       - name: github release
