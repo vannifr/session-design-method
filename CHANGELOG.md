@@ -4,9 +4,9 @@ All notable changes are recorded here. The format follows Keep a Changelog 1.1.0
 
 ## [Unreleased]
 
-## [0.1.0] - unreleased
+## [0.1.0] - 2026-11-29
 
-First tagged release; the date is set when the tag `v0.1.0` is cut.
+First tagged release.
 
 ### Added
 

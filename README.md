@@ -12,7 +12,7 @@ In plain words: you give it what you know about a speaker and an audience, and i
 
 A run returns a structured report: for each design step whether it passed or failed and why, the title and abstract candidates, the findings of the simulated review with the step each one points to, and a log of every decision. If a step fails (for example the why-now check, because the speaker gave no first-hand story), the report names it, you fix that input and run again. The [demo](examples/demo-conference-talk/README.md) shows a failing first run and the fixed second run side by side. A person decides what to submit.
 
-Status: version 0.x, pre-release. Nothing is tagged yet and the interfaces may still change. The specification number `spec: 1.0` names the contract the 0.x releases implement; it is not a claim that the project is a finished 1.0 product. This is one author's method and specification. It is not a recognised standard, and no standards body has reviewed or endorsed it.
+Status: version 0.x, pre-release. The first tag is v0.1.0 (2026-11-29) and the interfaces may still change. The specification number `spec: 1.0` names the contract the 0.x releases implement; it is not a claim that the project is a finished 1.0 product. This is one author's method and specification. It is not a recognised standard, and no standards body has reviewed or endorsed it.
 
 "Session Design Method" is a descriptive name for a method. It is not a registered trademark and no trademark right is claimed. Other methods may use similar words.
 
