@@ -1,0 +1,392 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/sdm/result.schema.json",
+  "title": "SDM result",
+  "type": "object",
+  "properties": {
+    "spec": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "mode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "submission",
+        "delivery",
+        "slice",
+        null
+      ]
+    },
+    "claim": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outputs": {
+      "type": "object",
+      "description": "Phase outputs keyed by phase id; a phase that did not run has no key.",
+      "properties": {
+        "P1": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P2": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P3": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P4": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P5": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P6": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P7": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P8": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P8q": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P9": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "P10": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "gates": {
+      "type": "array",
+      "items": {
+        "$ref": "gate-status.schema.json"
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "phase": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "phase",
+          "decision",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceId": {
+            "type": "string"
+          },
+          "marking": {
+            "type": "string",
+            "enum": [
+              "[OPINION]",
+              "[HYPOTHESIS]"
+            ]
+          }
+        },
+        "required": [
+          "claim"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "message"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "revisionRounds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "unresolvedFindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "finding": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "routesToPhase": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "finding",
+          "severity",
+          "routesToPhase"
+        ]
+      }
+    },
+    "increment": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "humanGate": {
+      "type": "object",
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "required",
+        "reasons"
+      ],
+      "additionalProperties": false
+    },
+    "abortedReason": {
+      "type": "string",
+      "enum": [
+        "AGENT_CALL_CAP_EXCEEDED",
+        "MAX_AGENTS_EXCEEDED",
+        "CIRCUIT_BREAKER_OPEN"
+      ]
+    },
+    "runReport": {
+      "type": "object",
+      "properties": {
+        "runId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "specVersion": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "implementationVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "P1",
+                  "P2",
+                  "P3",
+                  "P4",
+                  "P5",
+                  "P6",
+                  "P7",
+                  "P8",
+                  "P8q",
+                  "P9",
+                  "P10"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "ran",
+                  "skipped",
+                  "degraded",
+                  "aborted",
+                  "not-reached"
+                ]
+              },
+              "calls": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "status",
+              "calls"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cost": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "durationMs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "degradations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mustId": {
+                "type": "string",
+                "pattern": "^SDM-[0-9]{3}$"
+              },
+              "phase": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "mustId",
+              "phase",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "runId",
+        "specVersion",
+        "implementationVersion",
+        "phases",
+        "calls",
+        "tokens",
+        "cost",
+        "durationMs",
+        "degradations"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "spec",
+    "mode",
+    "claim",
+    "outputs",
+    "gates",
+    "decisions",
+    "provenance",
+    "warnings",
+    "revisionRounds",
+    "unresolvedFindings",
+    "increment",
+    "runReport"
+  ],
+  "additionalProperties": false
+}

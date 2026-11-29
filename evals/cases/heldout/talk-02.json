@@ -1,0 +1,12 @@
+{
+  "id": "talk-02",
+  "input": {
+    "conference": "Conference Zeta",
+    "kind": "talk",
+    "speaker_inventory": "Speaker F measured document edits per week across three teams for a quarter.",
+    "topic": "A 40-minute talk on keeping onboarding documents alive after the first month"
+  },
+  "kind": "talk",
+  "language": "en",
+  "synthetic": true
+}

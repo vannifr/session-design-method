@@ -1,0 +1,12 @@
+{
+  "language": "nl",
+  "brandRules": [
+    {
+      "id": "R1",
+      "rule": "plain words"
+    }
+  ],
+  "evidence": {
+    "idPattern": "^REF-[0-9]+$"
+  }
+}

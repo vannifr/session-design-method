@@ -1,0 +1,89 @@
+{
+  "name": "session-design-method",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Specification, schemas and conformance suite of the Session Design Method",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vannifr/session-design-method.git"
+  },
+  "homepage": "https://github.com/vannifr/session-design-method#readme",
+  "bugs": {
+    "url": "https://github.com/vannifr/session-design-method/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "conformance": "node --test conformance/",
+    "must-coverage": "node scripts/must-coverage.js",
+    "lock-check": "node scripts/lock-check.js",
+    "must-fail": "node scripts/must-fail.js",
+    "build": "node scripts/build.js",
+    "typecheck": "tsc -p .",
+    "lint": "eslint .",
+    "depcruise": "depcruise src --config .dependency-cruiser.cjs",
+    "knip": "knip",
+    "test:runtime": "npm run build && node --test tests/*.test.js tests/unit/*.test.js tests/evals/*.test.js",
+    "unit": "npm run build && node --test tests/unit/*.test.js",
+    "properties": "npm run build && node --test tests/unit/properties.test.js conformance/properties/loop-terminates.test.js",
+    "mutation": "stryker run && node scripts/mutation-gate.js",
+    "arch-check": "node scripts/arch-check.js --require-tests",
+    "count-tests": "node scripts/count-tests.js",
+    "test": "npm run build && node --test tests/*.test.js tests/*/*.test.js",
+    "evals:replay": "node evals/run.js replay",
+    "evals:ratchet": "node evals/run.js ratchet",
+    "evals:diff": "node evals/run.js diff",
+    "evals:calibrate": "node evals/run.js calibrate",
+    "docs:links": "node scripts/docs-check.js links",
+    "docs:sections": "node scripts/docs-check.js sections",
+    "docs:quickstart": "node scripts/docs-check.js quickstart",
+    "args-docs-sync": "node scripts/args-docs-sync.js",
+    "docs:test": "npm run docs:links && npm run docs:sections && npm run docs:quickstart",
+    "supply-chain": "node scripts/supply-chain-check.js",
+    "portability": "node scripts/portability-check.js",
+    "docs:inclusive": "node scripts/inclusive-check.js",
+    "community": "node scripts/community-check.js",
+    "versioning": "node scripts/versioning-check.js",
+    "must-fail:gates": "node scripts/must-fail-gates.js",
+    "must-fail:adapters": "node scripts/must-fail-adapters.js",
+    "gates": "npm run typecheck && npm run lint && npm run depcruise && npm run knip && npm run arch-check && npm run count-tests && npm run must-coverage && npm run must-fail && npm run supply-chain && npm run portability && npm run community && npm run versioning && npm run docs:links && npm run docs:sections && npm run docs:inclusive && npm run args-docs-sync && npm test && npm run properties",
+    "gates:full": "npm run gates && npm run mutation && npm run must-fail:gates && npm run must-fail:adapters",
+    "conformance:all": "SDM_ADAPTER=adapters/workflow-tool node --test conformance/ && SDM_ADAPTER=adapters/node-runner node --test conformance/",
+    "release:gate": "python3 -I scripts/release-gate.py"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@stryker-mutator/core": "10.1.1",
+    "@types/node": "22.20.5",
+    "dependency-cruiser": "18.7.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.14.0",
+    "fast-check": "4.10.2",
+    "knip": "6.44.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.1",
+    "workflow-script-harness": "git+https://github.com/vannifr/workflow-script-harness.git#18757a8bd8c422a5115d5cb2593e8f732f489e39"
+  },
+  "overrides": {
+    "qs": "6.17.1"
+  },
+  "files": [
+    "dist/",
+    "spec/",
+    "schemas/",
+    "adapters/",
+    "conformance/",
+    "!conformance/properties/",
+    "!conformance/security/",
+    "scripts/schema-lite.js",
+    "scripts/golden-scenarios.js",
+    "LICENSES/",
+    "NOTICE.md",
+    "CITATION.cff"
+  ]
+}

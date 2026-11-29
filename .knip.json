@@ -1,0 +1,5 @@
+{
+  "entry": ["src/adapters/workflow-tool.ts", "src/index.ts", "src/meta.ts", "scripts/*.js", "evals/*.js", "tests/**/*.js", "conformance/**/*.js"],
+  "project": ["src/**/*.ts", "scripts/**/*.js"],
+  "ignoreDependencies": ["@stryker-mutator/core", "dependency-cruiser", "@stryker-mutator/command-runner"]
+}

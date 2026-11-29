@@ -1,0 +1,2854 @@
+[
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "can",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 10",
+    "fix": "cut 38 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is",
+   "is",
+   "is",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "pass",
+    "evidence": "4 segments",
+    "fix": null
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 48 min exceeds contentMinutes 40",
+    "fix": "cut 8 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "fail",
+    "evidence": "no wegwijzer at the start of: b2",
+    "fix": "repeat the core sentence at the start of N"
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "pass",
+    "evidence": "all 1 role(s) addressed",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 24 min exceeds contentMinutes 10",
+    "fix": "cut 14 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "can",
+   "can"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "open",
+    "evidence": "not every block carries a feeling of 1-4 words",
+    "fix": null
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: y",
+    "fix": "address y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "pass",
+    "evidence": "at least one block carries a real, predict or think interaction",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "2 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 24 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 1 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "open",
+    "evidence": "args.audienceRoles not supplied",
+    "fix": null
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x",
+    "fix": "address x explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x",
+    "fix": "address x explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x",
+    "fix": "address x explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x",
+    "fix": "address x explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x, y",
+    "fix": "address x, y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x, y",
+    "fix": "address x, y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "open",
+    "evidence": "args.coreSentence not supplied",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 10,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x, y",
+    "fix": "address x, y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "fail",
+    "evidence": "upper bound 12 min exceeds contentMinutes 10",
+    "fix": "cut 2 min: remove whole blocks before trimming interactions"
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ },
+ {
+  "bs": [
+   "is"
+  ],
+  "roles": [
+   "x",
+   "y"
+  ],
+  "core": [
+   "core"
+  ],
+  "n": 40,
+  "res": {
+   "no-agenda-slide": {
+    "status": "pass",
+    "evidence": "no agenda or outline slide",
+    "fix": null
+   },
+   "arc-alternation": {
+    "status": "fail",
+    "evidence": "the arc never alternates: one beat is missing",
+    "fix": "add the missing beat so the talk moves between what is and what could be"
+   },
+   "role-coverage": {
+    "status": "fail",
+    "evidence": "no block addresses: x, y",
+    "fix": "address x, y explicitly in at least one block"
+   },
+   "interaction-moment": {
+    "status": "open",
+    "evidence": "no block carries delivery or interactionKind",
+    "fix": null
+   },
+   "segments-with-reset": {
+    "status": "fail",
+    "evidence": "1 segments",
+    "fix": "restructure into 4-5 segments, each with a reset"
+   },
+   "net-minutes": {
+    "status": "pass",
+    "evidence": "upper bound 12 min fits contentMinutes 40",
+    "fix": null
+   },
+   "signpost-per-boundary": {
+    "status": "pass",
+    "evidence": "the core sentence returns at all 0 segment boundaries",
+    "fix": null
+   },
+   "demo-in-steps-fallback": {
+    "status": "pass",
+    "evidence": "no demo block",
+    "fix": null
+   },
+   "verbatim-first-sentences": {
+    "status": "open",
+    "evidence": "no verbatimOpening on the first block",
+    "fix": null
+   }
+  }
+ }
+]

@@ -1,0 +1,10 @@
+export/
+__pycache__/
+node_modules/
+dist/
+reports/
+stryker-tmp/
+.env
+.env.*
+.claude/goals/
+.claude/settings.local.json

@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "CAP-1",
+  "title": "CAP-1: a normal small run (well under the cap) completes without aborting",
+  "outcome": "pass",
+  "seq": 1
+ },
+ {
+  "id": "CAP-2",
+  "title": "CAP-2: enough personas to exceed the call cap aborts the run with AGENT_CALL_CAP_EXCEEDED",
+  "outcome": "pass",
+  "seq": 2
+ },
+ {
+  "id": "P0-1",
+  "title": "P0-1: a single p0Summary is built once and every P0-consuming phase reads it through p0Text(), not ad-hoc \"|| '[not supplied]'\" interpolation",
+  "outcome": "pass",
+  "seq": 3
+ },
+ {
+  "id": "P0-2",
+  "title": "P0-2: p0Summary falls back to a well-defined placeholder when speakerInventory is absent, without crashing the run",
+  "outcome": "pass",
+  "seq": 4
+ },
+ {
+  "id": "CB-1",
+  "title": "CB-1: 3 nulls in the first 5 calls trip the circuit breaker and abort with CIRCUIT_BREAKER_OPEN",
+  "outcome": "pass",
+  "seq": 5
+ },
+ {
+  "id": "CB-2",
+  "title": "CB-2: isolated nulls (below the 3-of-5 threshold) do not trip the circuit breaker",
+  "outcome": "pass",
+  "seq": 6
+ },
+ {
+  "id": "BUDGET-1",
+  "title": "BUDGET-1: a revision round is skipped (not started) once spent/total exceeds 80%, leaving the finding in unresolvedFindings",
+  "outcome": "pass",
+  "seq": 7
+ },
+ {
+  "id": "BUDGET-2",
+  "title": "BUDGET-2: with no budget configured for the run, the guard is a no-op and the revision round proceeds normally",
+  "outcome": "pass",
+  "seq": 8
+ },
+ {
+  "id": "DEMO-1",
+  "title": "DEMO-1: routesToPhase enum includes P5 as a valid revision-routing target",
+  "outcome": "pass",
+  "seq": 9
+ },
+ {
+  "id": "DEMO-2",
+  "title": "DEMO-2: hasLiveDemo is parsed from args with a false default, and liveDemoFailureMode appears in the schema",
+  "outcome": "pass",
+  "seq": 10
+ },
+ {
+  "id": "DEMO-3",
+  "title": "DEMO-3: a run with hasLiveDemo omitted completes without requiring liveDemoFailureMode (regression)",
+  "outcome": "pass",
+  "seq": 11
+ },
+ {
+  "id": "DEMO-4",
+  "title": "DEMO-4: a run with hasLiveDemo: true completes and premortem includes liveDemoFailureMode",
+  "outcome": "pass",
+  "seq": 12
+ },
+ {
+  "id": "DEMO-5",
+  "title": "DEMO-5: a P10 finding routing to P5 triggers a revision round from P5 (and downstream)",
+  "outcome": "pass",
+  "seq": 13
+ },
+ {
+  "id": "MECH-1",
+  "title": "MECH-1: LOAD_BEARING_SCHEMA includes learningMechanismsPresent (8-item enum) and commitmentMechanismPresent",
+  "outcome": "pass",
+  "seq": 14
+ },
+ {
+  "id": "MECH-2",
+  "title": "MECH-2: P7 prompt states the derivation rule for commitmentMechanismPresent",
+  "outcome": "pass",
+  "seq": 15
+ },
+ {
+  "id": "MECH-3",
+  "title": "MECH-3: commitmentMechanismPresent: false does NOT block the run (soft gate)",
+  "outcome": "pass",
+  "seq": 16
+ },
+ {
+  "id": "MECH-4",
+  "title": "MECH-4: a normal run with commitmentMechanismPresent: true completes end to end",
+  "outcome": "pass",
+  "seq": 17
+ },
+ {
+  "id": "FMT-1",
+  "title": "FMT-1: WHY_NOW_SCHEMA includes formatChoiceJustified, formatChoiceReasoning, alternativeFormatWorthConsidering",
+  "outcome": "pass",
+  "seq": 18
+ },
+ {
+  "id": "FMT-2",
+  "title": "FMT-2: P3 prompt instructs format-choice assessment against claim and forensics",
+  "outcome": "pass",
+  "seq": 19
+ },
+ {
+  "id": "FMT-3",
+  "title": "FMT-3: a run without P1 forensics still completes (format check runs on fit alone)",
+  "outcome": "pass",
+  "seq": 20
+ },
+ {
+  "id": "FMT-4",
+  "title": "FMT-4: formatChoiceJustified: false does NOT block P3 gate or abort the run",
+  "outcome": "pass",
+  "seq": 21
+ },
+ {
+  "id": "DECK-1",
+  "title": "DECK-1: DECK_SCHEMA exists with required fields and P8¾ is in PHASE_ORDER between P8 and P9",
+  "outcome": "pass",
+  "seq": 22
+ },
+ {
+  "id": "DECK-2",
+  "title": "DECK-2: routesToPhase enum includes P8¾ as a valid revision-routing target",
+  "outcome": "pass",
+  "seq": 23
+ },
+ {
+  "id": "DECK-3",
+  "title": "DECK-3: omitting deckOutlineText skips P8¾ (no extra agent call, run completes)",
+  "outcome": "pass",
+  "seq": 24
+ },
+ {
+  "id": "DECK-4",
+  "title": "DECK-4: supplying deckOutlineText runs P8¾ and completes the run",
+  "outcome": "pass",
+  "seq": 25
+ },
+ {
+  "id": "DECK-5",
+  "title": "DECK-5: a P10 finding routing to P8¾ triggers revision from P8¾",
+  "outcome": "pass",
+  "seq": 26
+ },
+ {
+  "id": "DRYRUN-1",
+  "title": "DRYRUN-1: DRY_RUN_PLAN_SCHEMA exists with rungs array and eventDate is parsed",
+  "outcome": "pass",
+  "seq": 27
+ },
+ {
+  "id": "DRYRUN-2",
+  "title": "DRYRUN-2: a run with eventDate supplied completes and includes dryRunPlan",
+  "outcome": "pass",
+  "seq": 28
+ },
+ {
+  "id": "DRYRUN-3",
+  "title": "DRYRUN-3: a run without eventDate completes with sequence-relative timing",
+  "outcome": "pass",
+  "seq": 29
+ },
+ {
+  "id": "RETRO-1",
+  "title": "RETRO-1: RETRO_SCHEMA exists with required fields including evidenceDraftIsDraftOnly",
+  "outcome": "pass",
+  "seq": 30
+ },
+ {
+  "id": "RETRO-2",
+  "title": "RETRO-2: supplying postDeliveryReport triggers retro mode, skips P1-P10",
+  "outcome": "pass",
+  "seq": 31
+ },
+ {
+  "id": "RETRO-3",
+  "title": "RETRO-3: omitting postDeliveryReport leaves postDeliveryRetro undefined (regression)",
+  "outcome": "pass",
+  "seq": 32
+ },
+ {
+  "id": "EVID-1",
+  "title": "EVID-1: EVIDENCE_RULES constant states the never-invent / BEWIJS NODIG rule",
+  "outcome": "pass",
+  "seq": 33
+ },
+ {
+  "id": "EVID-2",
+  "title": "EVID-2: EVIDENCE_RULES is included in the P4 prompt",
+  "outcome": "pass",
+  "seq": 34
+ },
+ {
+  "id": "EVID-3",
+  "title": "EVID-3: EVIDENCE_RULES is included in the P6 prompt",
+  "outcome": "pass",
+  "seq": 35
+ },
+ {
+  "id": "EVID-4",
+  "title": "EVID-4: EVIDENCE_RULES is included in both the P9 generate and P9 audit prompts",
+  "outcome": "pass",
+  "seq": 36
+ },
+ {
+  "id": "EVID-5",
+  "title": "EVID-5: EVIDENCE_RULES is included in the P11 prompt",
+  "outcome": "pass",
+  "seq": 37
+ },
+ {
+  "id": "EVID-6",
+  "title": "EVID-6: EVIDENCE_RULES is included in the synthesis prompt",
+  "outcome": "pass",
+  "seq": 38
+ },
+ {
+  "id": "EVID-7",
+  "title": "EVID-7: TITLE_AUDIT_SCHEMA declares unsupportedClaims and the P9 audit prompt asks for it",
+  "outcome": "pass",
+  "seq": 39
+ },
+ {
+  "id": "EVID-8",
+  "title": "EVID-8: unsupportedClaims from a P9 audit response passes through to titleAbstract",
+  "outcome": "pass",
+  "seq": 40
+ },
+ {
+  "id": "LANG-1",
+  "title": "LANG-1: args.language is read, defaults to 'en', and the default is logged",
+  "outcome": "pass",
+  "seq": 41
+ },
+ {
+  "id": "LANG-2",
+  "title": "LANG-2: the P4 prompt states the output language for canNowSentence/mondayStoryToColleague",
+  "outcome": "pass",
+  "seq": 42
+ },
+ {
+  "id": "LANG-3",
+  "title": "LANG-3: the P6, P9 (generate + audit), P11 and synthesis prompts each state the output language",
+  "outcome": "pass",
+  "seq": 43
+ },
+ {
+  "id": "LANG-4",
+  "title": "LANG-4: a run without args.language completes normally (default applied, no crash)",
+  "outcome": "pass",
+  "seq": 44
+ },
+ {
+  "id": "PRIOR-1",
+  "title": "PRIOR-1: normal-mode result gains retroInput mirroring claim/premortem/loadBearing",
+  "outcome": "pass",
+  "seq": 45
+ },
+ {
+  "id": "PRIOR-2",
+  "title": "PRIOR-2: runPostDeliveryRetro reads args.priorRun and branches the \"nothing to compare\" log on its absence",
+  "outcome": "pass",
+  "seq": 46
+ },
+ {
+  "id": "PRIOR-3",
+  "title": "PRIOR-3: a malformed priorRun (premortem.failureModes not an array) is ignored without crashing",
+  "outcome": "pass",
+  "seq": 47
+ },
+ {
+  "id": "PRIOR-4",
+  "title": "PRIOR-4: a well-formed standalone priorRun (no same-invocation P1-P10) completes the retro",
+  "outcome": "pass",
+  "seq": 48
+ },
+ {
+  "id": "RERUN-1",
+  "title": "RERUN-1: a revision round starting at P6 also re-runs P7½, P8 and P8¾ when their input text was supplied",
+  "outcome": "pass",
+  "seq": 49
+ },
+ {
+  "id": "RERUN-2",
+  "title": "RERUN-2: a revision round only re-runs the optional phases whose input text was actually supplied",
+  "outcome": "pass",
+  "seq": 50
+ },
+ {
+  "id": "FROZEN-1",
+  "title": "FROZEN-1: when every actionable finding routes to a frozen artifact phase, no revision round runs",
+  "outcome": "pass",
+  "seq": 51
+ },
+ {
+  "id": "FROZEN-2",
+  "title": "FROZEN-2: the skipped-round log line mentions frozen artifacts",
+  "outcome": "pass",
+  "seq": 52
+ },
+ {
+  "id": "FROZEN-3",
+  "title": "FROZEN-3: a mix of frozen-routed and non-frozen-routed findings still triggers a revision round",
+  "outcome": "pass",
+  "seq": 53
+ },
+ {
+  "id": "CAP-3",
+  "title": "CAP-3: worst-case maximal-input run (all optional inputs, hasLiveDemo, 5 personas, a P3 revision, all gates maxing out retries) stays under AGENT_CALL_CAP",
+  "outcome": "pass",
+  "seq": 54
+ },
+ {
+  "id": "CONCEPT-1",
+  "title": "CONCEPT-1: args.sessionConceptText is included in the P3, P4, P6, P7 and P9 (generate + audit) prompts",
+  "outcome": "pass",
+  "seq": 55
+ },
+ {
+  "id": "CONCEPT-2",
+  "title": "CONCEPT-2: sessionConceptBlock frames the text as the speaker's existing thinking to build on, not restart from zero",
+  "outcome": "pass",
+  "seq": 56
+ },
+ {
+  "id": "CONCEPT-3",
+  "title": "CONCEPT-3: args.evidenceText is included in the P6, P7, P9 (generate + audit) and P10 prompts",
+  "outcome": "pass",
+  "seq": 57
+ },
+ {
+  "id": "CONCEPT-4",
+  "title": "CONCEPT-4: EVIDENCE_RULES states the E### citation requirement only when evidenceText is supplied",
+  "outcome": "pass",
+  "seq": 58
+ },
+ {
+  "id": "CONCEPT-5",
+  "title": "CONCEPT-5: both sessionConceptText and evidenceText omitted logs a single \"nothing to build on\" line, and the run completes unchanged (regression)",
+  "outcome": "pass",
+  "seq": 59
+ },
+ {
+  "id": "CONCEPT-6",
+  "title": "CONCEPT-6: supplying both sessionConceptText and evidenceText completes the run without crashing",
+  "outcome": "pass",
+  "seq": 60
+ },
+ {
+  "id": "MODE-1",
+  "title": "MODE-1: mode omitted logs the backward-compatibility line",
+  "outcome": "pass",
+  "seq": 61
+ },
+ {
+  "id": "MODE-2",
+  "title": "MODE-2: submission mode runs only Loop A through P6 then P9 — P7/P7½/P8/P8¾ never run even when build material is supplied, and it is logged as ignored",
+  "outcome": "pass",
+  "seq": 62
+ },
+ {
+  "id": "MODE-3",
+  "title": "MODE-3: delivery mode auto-freezes claim/title/abstract, skips P1-P3 initially, reuses P4/P6 and runs P7/P7½/P8/P8¾ unconditionally, producing artifacts",
+  "outcome": "pass",
+  "seq": 63
+ },
+ {
+  "id": "MODE-3b",
+  "title": "MODE-3b: delivery mode with an explicit frozenArtifacts wins over the auto-freeze default",
+  "outcome": "pass",
+  "seq": 64
+ },
+ {
+  "id": "MODE-4",
+  "title": "MODE-4: postDeliveryReport stays a hard either/or with args.mode",
+  "outcome": "pass",
+  "seq": 65
+ },
+ {
+  "id": "P7GEN-1",
+  "title": "P7GEN-1: buildLoadBearingSchema adds blocks (required) and diagnosticExercise only in delivery mode",
+  "outcome": "pass",
+  "seq": 66
+ },
+ {
+  "id": "P7GEN-2",
+  "title": "P7GEN-2: delivery mode produces blocks, diagnosticExercise and the exercises artifact from a single P7 call",
+  "outcome": "pass",
+  "seq": 67
+ },
+ {
+  "id": "P7GEN-3",
+  "title": "P7GEN-3: in submission mode or mode omitted, LOAD_BEARING_SCHEMA does not require blocks/exerciseArtifact",
+  "outcome": "pass",
+  "seq": 68
+ },
+ {
+  "id": "P7HALF-1",
+  "title": "P7HALF-1: P7½ runs unconditionally in delivery mode, stress-testing the generated exercises artifact",
+  "outcome": "pass",
+  "seq": 69
+ },
+ {
+  "id": "P7HALF-2",
+  "title": "P7HALF-2: buildP7HalfSchema adds measurementClaimMismatch only in delivery mode, and it routes to P7 (or P6 when unmeasurable)",
+  "outcome": "pass",
+  "seq": 70
+ },
+ {
+  "id": "P7HALF-3",
+  "title": "P7HALF-3: submission mode / mode omitted keeps P7½ gated on exerciseInstructionsText, no measurementClaimMismatch required",
+  "outcome": "pass",
+  "seq": 71
+ },
+ {
+  "id": "P8GEN-1",
+  "title": "P8GEN-1: delivery mode generates a minute plan then runs the existing P8_SCHEMA gate check against it",
+  "outcome": "pass",
+  "seq": 72
+ },
+ {
+  "id": "P8GEN-2",
+  "title": "P8GEN-2: P8_SCHEMA gains materialsListComplete and noUnavoidableDependency",
+  "outcome": "pass",
+  "seq": 73
+ },
+ {
+  "id": "P8GEN-3",
+  "title": "P8GEN-3: submission mode / mode omitted keeps P8 gated on minutePlanDraftText (regression)",
+  "outcome": "pass",
+  "seq": 74
+ },
+ {
+  "id": "P8QGEN-1",
+  "title": "P8QGEN-1: delivery mode generates a deck outline FROM the P8 minute plan, then runs DECK_SCHEMA checks",
+  "outcome": "pass",
+  "seq": 75
+ },
+ {
+  "id": "P8QGEN-2",
+  "title": "P8QGEN-2: submission mode / mode omitted keeps P8¾ gated on deckOutlineText (regression)",
+  "outcome": "pass",
+  "seq": 76
+ },
+ {
+  "id": "REWORK-1",
+  "title": "REWORK-1: supplying exerciseInstructionsText/minutePlanDraftText/deckOutlineText in delivery mode reworks it and reports changes",
+  "outcome": "pass",
+  "seq": 77
+ },
+ {
+  "id": "REWORK-2",
+  "title": "REWORK-2: with no draft input at all, changes defaults to the fixed \"generated from scratch\" entry",
+  "outcome": "pass",
+  "seq": 78
+ },
+ {
+  "id": "P0STRUCT-1",
+  "title": "P0STRUCT-1: a structured speakerInventory object is accepted, and a plain string still works unchanged",
+  "outcome": "pass",
+  "seq": 79
+ },
+ {
+  "id": "P0STRUCT-2",
+  "title": "P0STRUCT-2: p0Text() serializes a structured object into labelled sections",
+  "outcome": "pass",
+  "seq": 80
+ },
+ {
+  "id": "P0STRUCT-3",
+  "title": "P0STRUCT-3: P7 names the P0 category the load-bearing block draws on when speakerInventory is structured",
+  "outcome": "pass",
+  "seq": 81
+ },
+ {
+  "id": "ARTIFACTS-1",
+  "title": "ARTIFACTS-1: artifacts.exercises/minutePlan/deckOutline are null when their generative phase did not run",
+  "outcome": "pass",
+  "seq": 82
+ },
+ {
+  "id": "ARTIFACTS-2",
+  "title": "ARTIFACTS-2: a first-ever generation is v0.1 by default",
+  "outcome": "pass",
+  "seq": 83
+ },
+ {
+  "id": "ARTIFACTS-3",
+  "title": "ARTIFACTS-3: args.artifactVersions supplies the starting point for numbering",
+  "outcome": "pass",
+  "seq": 84
+ },
+ {
+  "id": "DRYFIND-1",
+  "title": "DRYFIND-1: dryRunFindings route per the method's feedback-edge table, and category \"other\" routes to none and is logged",
+  "outcome": "pass",
+  "seq": 85
+ },
+ {
+  "id": "DRYFIND-2",
+  "title": "DRYFIND-2: rung 3 difficulty-miscalibrated routes to P7, rung 3 discovery-doesnt-fire routes to P6, rung 4 timing-overrun routes to P8",
+  "outcome": "pass",
+  "seq": 86
+ },
+ {
+  "id": "DRYFIND-3",
+  "title": "DRYFIND-3: a dryRunFinding routing to P7 triggers a shared revision round (same bound as P10 findings)",
+  "outcome": "pass",
+  "seq": 87
+ },
+ {
+  "id": "CHECKLIST-1",
+  "title": "CHECKLIST-1: quality checklist runs only in delivery mode; submission mode / mode omitted skip it and log why",
+  "outcome": "pass",
+  "seq": 88
+ },
+ {
+  "id": "CHECKLIST-2",
+  "title": "CHECKLIST-2: items only a human can confirm default to open unless dryRunFindings supplies evidence",
+  "outcome": "pass",
+  "seq": 89
+ },
+ {
+  "id": "CHECKLIST-3",
+  "title": "CHECKLIST-3: the checklist runs in delivery mode and the full items array is returned; synthesis carries only per-section counts",
+  "outcome": "pass",
+  "seq": 90
+ },
+ {
+  "id": "METHOD11-1",
+  "title": "METHOD11-1: CFP_MINING_SCHEMA gains gradedFacts and applies regardless of mode",
+  "outcome": "pass",
+  "seq": 91
+ },
+ {
+  "id": "METHOD11-2",
+  "title": "METHOD11-2: in delivery mode, P10 reviews the built session and states the ~1.5x optimistic timing caveat",
+  "outcome": "pass",
+  "seq": 92
+ },
+ {
+  "id": "METHOD11-3",
+  "title": "METHOD11-3: DRY_RUN_PLAN_SCHEMA gains instrumentation, populated in the result",
+  "outcome": "pass",
+  "seq": 93
+ },
+ {
+  "id": "REVLOOP12-1",
+  "title": "REVLOOP12-1: a revision round starting at or before P7 regenerates exercises/minutePlan/deckOutline with a version bump citing the finding",
+  "outcome": "pass",
+  "seq": 94
+ },
+ {
+  "id": "REVLOOP12-2",
+  "title": "REVLOOP12-2: a frozen exercises artifact (exerciseMaterial) is never regenerated during revision — logged as a report-only conflict",
+  "outcome": "pass",
+  "seq": 95
+ },
+ {
+  "id": "REVLOOP12-3",
+  "title": "REVLOOP12-3: the frozen-phase skip-round guard is extended to a frozen minute plan",
+  "outcome": "pass",
+  "seq": 96
+ },
+ {
+  "id": "EVIDLANG12-1",
+  "title": "EVIDLANG12-1: EVIDENCE_RULES is included in the P7 (delivery), P8 minute-plan, P8¾ deck-outline and checklist prompts",
+  "outcome": "pass",
+  "seq": 97
+ },
+ {
+  "id": "EVIDLANG12-2",
+  "title": "EVIDLANG12-2: args.language governs the P8 minute-plan and P8¾ deck-outline generation prompts",
+  "outcome": "pass",
+  "seq": 98
+ },
+ {
+  "id": "CAPDEL-1",
+  "title": "CAPDEL-1: delivery mode with 5 personas and one revision round stays under AGENT_CALL_CAP",
+  "outcome": "pass",
+  "seq": 99
+ },
+ {
+  "id": "SLICE-1",
+  "title": "SLICE-1: depth omitted defaults to dirt, logged",
+  "outcome": "pass",
+  "seq": 100
+ },
+ {
+  "id": "SLICE-2",
+  "title": "SLICE-2: an unknown depth value defaults to dirt, logged",
+  "outcome": "pass",
+  "seq": 101
+ },
+ {
+  "id": "SLICE-3",
+  "title": "SLICE-3: modes submission, delivery, and omitted are unaffected — result.increment stays null unless slice-highway",
+  "outcome": "pass",
+  "seq": 102
+ },
+ {
+  "id": "WHOLEROUTE-1",
+  "title": "WHOLEROUTE-1: requesting a depth that would skip a level is refused and capped at prior+1, logged",
+  "outcome": "pass",
+  "seq": 103
+ },
+ {
+  "id": "WHOLEROUTE-2",
+  "title": "WHOLEROUTE-2: raising exactly one depth (dirt -> cobblestone) is never refused",
+  "outcome": "pass",
+  "seq": 104
+ },
+ {
+  "id": "WHOLEROUTE-3",
+  "title": "WHOLEROUTE-3: no priorIncrement supplied — no refusal regardless of requested depth (first pass)",
+  "outcome": "pass",
+  "seq": 105
+ },
+ {
+  "id": "CUT-1",
+  "title": "CUT-1: args.cutBlocks and dryRunFindings category \"cut\" are both read to remove blocks before deepening, logged",
+  "outcome": "pass",
+  "seq": 106
+ },
+ {
+  "id": "CUT-2",
+  "title": "CUT-2: a \"cut\" category dryRunFinding never triggers the generic \"does not route anywhere\" warning",
+  "outcome": "pass",
+  "seq": 107
+ },
+ {
+  "id": "DEPTHFIELDS-1",
+  "title": "DEPTHFIELDS-1: dirt depth returns only the dirt-level block fields — no keyLines/sourceLine/slideText/evidence/personas/premortem",
+  "outcome": "pass",
+  "seq": 108
+ },
+ {
+  "id": "DEPTHFIELDS-2",
+  "title": "DEPTHFIELDS-2: cobblestone depth adds keyLines/sourceLine/slideText, top-3 premortem and ONE non-technical persona check, no asphalt-level fields",
+  "outcome": "pass",
+  "seq": 109
+ },
+ {
+  "id": "DEPTHFIELDS-3",
+  "title": "DEPTHFIELDS-3: asphalt depth adds slide text per slide, verbatim opening/closing, exercise material on the exercise block only, a deck craft check and up to 4 persona reviews",
+  "outcome": "pass",
+  "seq": 110
+ },
+ {
+  "id": "CAPS-1",
+  "title": "CAPS-1: SLICE_CALL_CAPS declares dirt<=6, cobblestone<=12, asphalt<=22, and EFFECTIVE_AGENT_CALL_CAP is enforced through safeAgent()'s existing cap",
+  "outcome": "pass",
+  "seq": 111
+ },
+ {
+  "id": "CAPS-2",
+  "title": "CAPS-2: a normal dirt-depth run stays well under its cap of 6",
+  "outcome": "pass",
+  "seq": 112
+ },
+ {
+  "id": "CAPS-3",
+  "title": "CAPS-3: a normal cobblestone-depth run stays well under its cap of 12",
+  "outcome": "pass",
+  "seq": 113
+ },
+ {
+  "id": "CAPS-4",
+  "title": "CAPS-4: a normal asphalt-depth run (including the 4 persona reviews) stays well under its cap of 22",
+  "outcome": "pass",
+  "seq": 114
+ },
+ {
+  "id": "TIMING-1",
+  "title": "TIMING-1: block-level timing is a duration range, never minute-by-minute — totalRange sums block ranges",
+  "outcome": "pass",
+  "seq": 115
+ },
+ {
+  "id": "TIMING-2",
+  "title": "TIMING-2: default contentMinutes is slotMinutes (default 60) minus 5, and timingWithinSlot is true when the route fits",
+  "outcome": "pass",
+  "seq": 116
+ },
+ {
+  "id": "TIMING-3",
+  "title": "TIMING-3: timingWithinSlot is false and cut proposals remove whole blocks before proposing any trim, when args.contentMinutes is tight",
+  "outcome": "pass",
+  "seq": 117
+ },
+ {
+  "id": "TIMING-4",
+  "title": "TIMING-4: args.contentMinutes overrides the default",
+  "outcome": "pass",
+  "seq": 118
+ },
+ {
+  "id": "INCREMENT-1",
+  "title": "INCREMENT-1: result.increment carries depth, blocks, slideTitles, checkpoints, totalRange, refused, dod, humanGate",
+  "outcome": "pass",
+  "seq": 119
+ },
+ {
+  "id": "INCREMENT-2",
+  "title": "INCREMENT-2: humanGate.kind is \"rough dry-run\" after dirt, \"stopwatch dry-run per block\" after cobblestone, \"dry-run with 3-4 people\" after asphalt",
+  "outcome": "pass",
+  "seq": 120
+ },
+ {
+  "id": "INCREMENT-3",
+  "title": "INCREMENT-3: evidenceChecked is trivially true at dirt (no evidence claims made yet) and reflects sourceLine presence at cobblestone+",
+  "outcome": "pass",
+  "seq": 121
+ },
+ {
+  "id": "NOAUTOCONTINUE-1",
+  "title": "NOAUTOCONTINUE-1: a run never advances depth by itself — the result carries no auto-continuation field, and the log states a new run is required",
+  "outcome": "pass",
+  "seq": 122
+ },
+ {
+  "id": "SLICEHW-1",
+  "title": "SLICEHW-1: slice mode at depth highway reuses the existing delivery-mode pass, fed by priorIncrement instead of free text",
+  "outcome": "pass",
+  "seq": 123
+ },
+ {
+  "id": "SLICEHW-2",
+  "title": "SLICEHW-2: priorIncrement is serialized into exerciseInstructionsText/minutePlanDraftText/deckOutlineText instead of free text",
+  "outcome": "pass",
+  "seq": 124
+ },
+ {
+  "id": "SLICEHW-3",
+  "title": "SLICEHW-3: highway respects the whole-route-first guard too — skipping from dirt straight to highway is refused and capped at cobblestone",
+  "outcome": "pass",
+  "seq": 125
+ },
+ {
+  "id": "NOFILEWRITE-1",
+  "title": "NOFILEWRITE-1: every slice-mode generation/check prompt states the agent must return output and not create or edit files",
+  "outcome": "pass",
+  "seq": 126
+ },
+ {
+  "id": "AGENTTYPE-1",
+  "title": "AGENTTYPE-1: every slice-mode safeAgent call passes opts.agentType \"session-designer-readonly\"",
+  "outcome": "pass",
+  "seq": 127
+ },
+ {
+  "id": "AGENTTYPE-2",
+  "title": "AGENTTYPE-2: the session-designer-readonly agent definition exists with no write-capable tool",
+  "outcome": "pass",
+  "seq": 128
+ },
+ {
+  "id": null,
+  "title": "SLICE-REGRESSION-1: a default-mode run (mode omitted) behaves exactly as before spec 13",
+  "outcome": "pass",
+  "seq": 129
+ },
+ {
+  "id": "EVM-1",
+  "title": "EVM-1: evidenceMining is off by default — a slice run without it runs the normal increment and returns no evidenceReport",
+  "outcome": "pass",
+  "seq": 130
+ },
+ {
+  "id": "EVM-2",
+  "title": "EVM-2: evidenceMining is rejected outside slice mode and at depths that do not allow it",
+  "outcome": "pass",
+  "seq": 131
+ },
+ {
+  "id": "EVM-2b",
+  "title": "EVM-2b: evidenceMining is rejected in a run that includes a revision round (slice highway runs the delivery pass)",
+  "outcome": "pass",
+  "seq": 132
+ },
+ {
+  "id": "EVM-2c",
+  "title": "EVM-2c: purpose verify is validated first (slice, asphalt, sourceStatus), then runs its lenses",
+  "outcome": "pass",
+  "seq": 133
+ },
+ {
+  "id": "EVM-3",
+  "title": "EVM-3: audience context and source status are part of every lens prompt",
+  "outcome": "pass",
+  "seq": 134
+ },
+ {
+  "id": "EVM-3b",
+  "title": "EVM-3b: purpose verify without sourceStatus is rejected",
+  "outcome": "pass",
+  "seq": 135
+ },
+ {
+  "id": "EVM-5",
+  "title": "EVM-5: an item with one missing quote is dropped and listed, never silently removed",
+  "outcome": "pass",
+  "seq": 136
+ },
+ {
+  "id": "EVM-6",
+  "title": "EVM-6: an item the refuting verifier rejects is dropped and listed with its reason",
+  "outcome": "pass",
+  "seq": 137
+ },
+ {
+  "id": "EVM-6b",
+  "title": "EVM-6b: both verification agents run on the intended models, in parallel per stage",
+  "outcome": "pass",
+  "seq": 138
+ },
+ {
+  "id": "EVM-7",
+  "title": "EVM-7: purpose defaults to verify",
+  "outcome": "pass",
+  "seq": 139
+ },
+ {
+  "id": "EVM-8",
+  "title": "EVM-8: discover is allowed at dirt without a priorIncrement and returns a report instead of an increment",
+  "outcome": "pass",
+  "seq": 140
+ },
+ {
+  "id": "EVM-9",
+  "title": "EVM-9: discover without audienceContext is rejected",
+  "outcome": "pass",
+  "seq": 141
+ },
+ {
+  "id": "EVM-10",
+  "title": "EVM-10: discover uses exactly the two lenses, all read-only",
+  "outcome": "pass",
+  "seq": 142
+ },
+ {
+  "id": "EVM-11",
+  "title": "EVM-11: a discovered item that fails verification never reaches the report and is listed as dropped",
+  "outcome": "pass",
+  "seq": 143
+ },
+ {
+  "id": "EVM-11b",
+  "title": "EVM-11b: a verification agent that fails (null) drops the item instead of trusting it",
+  "outcome": "pass",
+  "seq": 144
+ },
+ {
+  "id": "EVM-12",
+  "title": "EVM-12: more than five items never reach the report — the excess is dropped and listed",
+  "outcome": "pass",
+  "seq": 145
+ },
+ {
+  "id": "EVM-13",
+  "title": "EVM-13: every reported item names a target moment; an item without one is dropped and listed",
+  "outcome": "pass",
+  "seq": 146
+ },
+ {
+  "id": "EVM-14",
+  "title": "EVM-14: evidenceGaps (0-3) run phase 0 per gap; more than three is rejected; approved sources are downloaded",
+  "outcome": "pass",
+  "seq": 147
+ },
+ {
+  "id": "EVM-15",
+  "title": "EVM-15: counts and token use are logged and returned (token use when a budget is configured)",
+  "outcome": "pass",
+  "seq": 148
+ },
+ {
+  "id": "EVM-16",
+  "title": "EVM-16: a discover run stays well under the call cap and counts every call against it (cap 60, not the slice depth cap)",
+  "outcome": "pass",
+  "seq": 149
+ },
+ {
+  "id": "EVM-17",
+  "title": "EVM-17: mining agents return data only — no deck, register or outline writes — and phase 0 is the only agent allowed to write (library fiches)",
+  "outcome": "pass",
+  "seq": 150
+ },
+ {
+  "id": "EVM-18",
+  "title": "EVM-18: with evidenceGaps and no approvedSources phase 0 only proposes — candidates with stable ids, no lens, no download, empty items",
+  "outcome": "pass",
+  "seq": 151
+ },
+ {
+  "id": "EVM-19",
+  "title": "EVM-19: candidate agents use the read-only agent type and are told not to download or write",
+  "outcome": "pass",
+  "seq": 152
+ },
+ {
+  "id": "EVM-20",
+  "title": "EVM-20: approvedSources downloads only the approved candidates (by id or URL), then the lenses run",
+  "outcome": "pass",
+  "seq": 153
+ },
+ {
+  "id": "EVM-21",
+  "title": "EVM-21: an approved entry that matches no proposed candidate is rejected before any agent runs",
+  "outcome": "pass",
+  "seq": 154
+ },
+ {
+  "id": "EVM-22",
+  "title": "EVM-22: a download whose cited passage is absent from the downloaded text is dropped and listed, and never reaches the lenses",
+  "outcome": "pass",
+  "seq": 155
+ },
+ {
+  "id": "EVM-23",
+  "title": "EVM-23: without evidenceGaps there is no phase 0 (no proposal, no download), even if approvedSources is passed",
+  "outcome": "pass",
+  "seq": 156
+ },
+ {
+  "id": "EVM-4",
+  "title": "EVM-4: verify runs exactly the three lenses (steelman, five sceptical personas, cross-source patterns), all read-only",
+  "outcome": "pass",
+  "seq": 157
+ },
+ {
+  "id": "EVM-4b",
+  "title": "EVM-4b: verify reuses the two-step verification and the report carries the extra sections",
+  "outcome": "pass",
+  "seq": 158
+ },
+ {
+  "id": "EVM-4c",
+  "title": "EVM-4c: verify forces at most five insights; sections still list every verified item",
+  "outcome": "pass",
+  "seq": 159
+ },
+ {
+  "id": "EVM-4d",
+  "title": "EVM-4d: in verify an item without a valid target block is dropped and listed; a pattern with fewer than three sources too",
+  "outcome": "pass",
+  "seq": 160
+ },
+ {
+  "id": "EVM-4e",
+  "title": "EVM-4e: verify still needs sourceStatus, asphalt and no revision round; a run without priorIncrement logs that no claims were supplied",
+  "outcome": "pass",
+  "seq": 161
+ },
+ {
+  "id": "EVM-9b",
+  "title": "EVM-9b: steelman can still be added to a discover run via args.lenses and then runs read-only as a third lens",
+  "outcome": "pass",
+  "seq": 162
+ },
+ {
+  "id": "ADG-1",
+  "title": "ADG-1: the guard is on by default in slice mode, off with args.guard false, and never changes the blocks or the depth",
+  "outcome": "pass",
+  "seq": 163
+ },
+ {
+  "id": "ADG-2",
+  "title": "ADG-2: every technique reference of the catalogue exists as a heading in technieken.md",
+  "outcome": "pass",
+  "seq": 164
+ },
+ {
+  "id": "ADG-3",
+  "title": "ADG-3: each depth applies exactly its cumulative checks",
+  "outcome": "pass",
+  "seq": 165
+ },
+ {
+  "id": "ADG-4",
+  "title": "ADG-4: a lower depth never applies a later check, even when the agent returns one",
+  "outcome": "pass",
+  "seq": 166
+ },
+ {
+  "id": "ADG-5",
+  "title": "ADG-5: the mechanical checks need no agent call and are decided even when the judged call fails",
+  "outcome": "pass",
+  "seq": 167
+ },
+ {
+  "id": "ADG-5b",
+  "title": "ADG-5b: the mechanical checks fail on a bad increment, each with a concrete fix",
+  "outcome": "pass",
+  "seq": 168
+ },
+ {
+  "id": "ADG-6",
+  "title": "ADG-6: a role of args.audienceRoles that no block addresses fails the coverage check, and roleCoverage lists it",
+  "outcome": "pass",
+  "seq": 169
+ },
+ {
+  "id": "ADG-7",
+  "title": "ADG-7: one read-only agent call per run, with agentType session-designer-readonly",
+  "outcome": "pass",
+  "seq": 170
+ },
+ {
+  "id": "ADG-8",
+  "title": "ADG-8: a pass without a quote that occurs in the increment becomes open",
+  "outcome": "pass",
+  "seq": 171
+ },
+ {
+  "id": "ADG-9",
+  "title": "ADG-9: output shape of increment.guard",
+  "outcome": "pass",
+  "seq": 172
+ },
+ {
+  "id": "ADG-10",
+  "title": "ADG-10: failing checks map to dryRunFindings suggestions",
+  "outcome": "pass",
+  "seq": 173
+ },
+ {
+  "id": "ADG-11",
+  "title": "ADG-11: the new block fields are optional and bounded",
+  "outcome": "pass",
+  "seq": 174
+ },
+ {
+  "id": "ADG-12",
+  "title": "ADG-12: blocks without the new fields give open on the checks that need them, never an error",
+  "outcome": "pass",
+  "seq": 175
+ },
+ {
+  "id": "ADG-13",
+  "title": "ADG-13: arcText, audienceRoles and coreSentence reach the guard prompt and the generation prompt",
+  "outcome": "pass",
+  "seq": 176
+ },
+ {
+  "id": "ADG-14",
+  "title": "ADG-14: missing input gives open on the arc checks that need it, never an invented value",
+  "outcome": "pass",
+  "seq": 177
+ },
+ {
+  "id": "ADG-14b",
+  "title": "ADG-14b: the signpost check passes when every segment boundary repeats the core sentence and fails when one does not",
+  "outcome": "pass",
+  "seq": 178
+ },
+ {
+  "id": "ADG-14c",
+  "title": "ADG-14c: a demo block without a fallback fails the demo check and the asphalt opening must be scripted",
+  "outcome": "pass",
+  "seq": 179
+ },
+ {
+  "id": "ADG-15",
+  "title": "ADG-15: the slice caps include the guard call and highway keeps 60",
+  "outcome": "pass",
+  "seq": 180
+ },
+ {
+  "id": "ADG-16",
+  "title": "ADG-16: a cap hit in a highway run stops with a partial result and no guard",
+  "outcome": "pass",
+  "seq": 181
+ },
+ {
+  "id": "ADG-16b",
+  "title": "ADG-16b: the highway guard applies only the observation form and cites a quote from the increment",
+  "outcome": "pass",
+  "seq": 182
+ },
+ {
+  "id": "ADG-17",
+  "title": "ADG-17: a mining run does not run the guard and returns no increment guard",
+  "outcome": "pass",
+  "seq": 183
+ },
+ {
+  "id": "ATT-1",
+  "title": "ATT-1: the register is on by default in slice mode, off with args.assumptions false, and never changes the blocks or the depth",
+  "outcome": "pass",
+  "seq": 184
+ },
+ {
+  "id": "ATT-2",
+  "title": "ATT-2: every item has the specified shape; an item without testQuestion or a valid testWay is dropped",
+  "outcome": "pass",
+  "seq": 185
+ },
+ {
+  "id": "ATT-3",
+  "title": "ATT-3: the agent can only return open; tested and refuted come from args.assumptionResults with evidence, and from priorIncrement by id",
+  "outcome": "pass",
+  "seq": 186
+ },
+ {
+  "id": "ATT-4",
+  "title": "ATT-4: engagement none or omitted changes a client test into a dry-run, logged; booking and cfp keep it",
+  "outcome": "pass",
+  "seq": 187
+ },
+ {
+  "id": "ATT-5",
+  "title": "ATT-5: a client or organiser not yet consulted gives a reminder and the client questions at the human gate",
+  "outcome": "pass",
+  "seq": 188
+ },
+ {
+  "id": "ATT-6",
+  "title": "ATT-6: at dirt the reminder is given without a client assumption, saying the skeleton has not been shown; at deeper depths it needs an open client item",
+  "outcome": "pass",
+  "seq": 189
+ },
+ {
+  "id": "ATT-7",
+  "title": "ATT-7: no reminder when the client was consulted, with no external party, or when the register is off",
+  "outcome": "pass",
+  "seq": 190
+ },
+ {
+  "id": "ATT-8",
+  "title": "ATT-8: the run never sends or writes anything to a client",
+  "outcome": "pass",
+  "seq": 191
+ },
+ {
+  "id": "ATT-9",
+  "title": "ATT-9: the synthesis report names the number of open assumptions, and an open assumption never blocks the run",
+  "outcome": "pass",
+  "seq": 192
+ },
+ {
+  "id": "ATT-10",
+  "title": "ATT-10: one agent call per run; the slice caps are 6, 12 and 22 and highway keeps 60; counts are logged",
+  "outcome": "pass",
+  "seq": 193
+ },
+ {
+  "id": "ATT-11",
+  "title": "ATT-11: the highway run carries the register and the reminder too",
+  "outcome": "pass",
+  "seq": 194
+ },
+ {
+  "id": "ATT-12",
+  "title": "ATT-12: submission, delivery, discover and retro modes run no register and return no increment assumptions",
+  "outcome": "pass",
+  "seq": 195
+ },
+ {
+  "id": "ATT-13",
+  "title": "ATT-13: reported gaps come back as webResearchNeeded with at most three suggested evidenceGaps, never searched, absent without gaps",
+  "outcome": "pass",
+  "seq": 196
+ },
+ {
+  "id": "AUT-1",
+  "title": "AUT-1: without args.autonomous the humanGate is exactly { required, kind } at all four depths; autonomous outside slice mode changes nothing and is logged",
+  "outcome": "pass",
+  "seq": 197
+ },
+ {
+  "id": "AUT-2",
+  "title": "AUT-2: with every condition true at dirt the gate is open with no reasons and keeps its kind; one false condition gives exactly one reason",
+  "outcome": "pass",
+  "seq": 198
+ },
+ {
+  "id": "AUT-3",
+  "title": "AUT-3: each condition made false separately blocks with the matching reason; several give several reasons",
+  "outcome": "pass",
+  "seq": 199
+ },
+ {
+  "id": "AUT-3b",
+  "title": "AUT-3b: an abort blocks the gate with the reason",
+  "outcome": "pass",
+  "seq": 200
+ },
+ {
+  "id": "AUT-4",
+  "title": "AUT-4: missing or malformed data blocks and never throws",
+  "outcome": "pass",
+  "seq": 201
+ },
+ {
+  "id": "AUT-5",
+  "title": "AUT-5: any [BEWIJS NODIG] marker blocks; a carried-over one is listed in carriedMarkers; case and whitespace are ignored; at highway artifacts are scanned",
+  "outcome": "pass",
+  "seq": 202
+ },
+ {
+  "id": "AUT-6",
+  "title": "AUT-6: engagement booking without clientConsulted blocks at dirt even without a client assumption; clientConsulted unblocks it; every open assumption blocks (conservative)",
+  "outcome": "pass",
+  "seq": 203
+ },
+ {
+  "id": "AUT-7",
+  "title": "AUT-7: the gate makes no agent call and agent text cannot influence it",
+  "outcome": "pass",
+  "seq": 204
+ },
+ {
+  "id": "AUT-8",
+  "title": "AUT-8: args.pendingJij is required; each item adds a reason; unknown kinds and non-objects block",
+  "outcome": "pass",
+  "seq": 205
+ },
+ {
+  "id": "AUT-9",
+  "title": "AUT-9: asphalt and highway are always required with the fixed reason; cobblestone can open",
+  "outcome": "pass",
+  "seq": 206
+ },
+ {
+  "id": "AUT-10",
+  "title": "AUT-10: maxAgents aborts with MAX_AGENTS_EXCEEDED after the counted calls; invalid values throw before any agent call; omitted is unchanged",
+  "outcome": "pass",
+  "seq": 207
+ },
+ {
+  "id": "AUT-11",
+  "title": "AUT-11: the counter includes guard, register, synthesis and null results; agentUsage appears only with maxAgents or autonomous",
+  "outcome": "pass",
+  "seq": 208
+ },
+ {
+  "id": "AUT-12",
+  "title": "AUT-12: an abort after generation gives complete false, required true and the completed list; highway likewise; a spec 01 abort gains no complete",
+  "outcome": "pass",
+  "seq": 209
+ },
+ {
+  "id": "AUT-13",
+  "title": "AUT-13: maxAgents can only tighten: it lowers the cap and never raises it",
+  "outcome": "pass",
+  "seq": 210
+ },
+ {
+  "id": "AUT-14",
+  "title": "AUT-14: one depth per run: an open gate does not chain, and a skipped depth is refused with autonomous too",
+  "outcome": "pass",
+  "seq": 211
+ },
+ {
+  "id": "AUT-15",
+  "title": "AUT-15: the other modes and the retro return no reasons; maxAgents applies to them",
+  "outcome": "pass",
+  "seq": 212
+ }
+]

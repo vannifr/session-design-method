@@ -1,0 +1,3 @@
+# exact addresses only; one per line: address<TAB>reason
+maria.jansen@mail-provider.example.nl	fixture for the privacy must-fail case in security-conformance.js (historic commits)
+git@github.com	ssh user of a git URL for the project own public dependency, in lockfile history (historic commits)

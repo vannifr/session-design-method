@@ -1,0 +1,38 @@
+{
+  "cfpText": "Fictional demo, not real data. Example Conf call for proposals: half-hour talks, English, practitioner track. Selection favours sessions the audience can apply the following Monday.",
+  "conferenceName": "Example Conf",
+  "format": "talk",
+  "mode": "submission",
+  "language": "en",
+  "priorProgrammeText": "Fictional demo, not real data. Example Conf previous edition, invented programme: 14 talks. [ILLUSTRATIVE] 5 on tooling, 4 on hiring, [ILLUSTRATIVE] 3 on culture, 2 on management. Titles are mostly question-shaped. A counter-current talk on boring onboarding checklists won a slot.",
+  "speakerInventory": {
+    "deepExpertise": [
+      "Alex Example designs remote onboarding programmes for software teams in an invented company called Sample Works."
+    ],
+    "credentialsAndCommunityStanding": [
+      "Organiser of a small invented meetup, Remote Teams Sample Night."
+    ],
+    "priorSessionInventory": [
+      "One lightning talk titled Onboarding Tips, given at an invented meetup."
+    ],
+    "deliveryMethodologyInHabitualUse": [
+      "Slides with a live poll."
+    ],
+    "constraints": {
+      "productionLanguages": "English",
+      "comprehensionLanguages": "English"
+    },
+    "businessSituation": [
+      "Invented consulting practice, Sample Works, seeking conference visibility."
+    ],
+    "ipHygiene": [
+      "All examples are invented; no client material is used."
+    ],
+    "firstHandStories": [
+      "At Sample Works, Alex introduced a one-page team agreement that expires after one month unless the newcomer and the team renew it together. In the invented pilot of [ILLUSTRATIVE] 12 hires, repeated basic questions in week two fell from [ILLUSTRATIVE] 22 per hire to [ILLUSTRATIVE] 9 per hire."
+    ],
+    "assetsAndAccess": [
+      "A fictional anonymised agreement template and a fictional one-month review checklist, [ILLUSTRATIVE] data only."
+    ]
+  }
+}

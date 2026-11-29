@@ -1,0 +1,3245 @@
+{
+ "full": {
+  "spec": "1.0",
+  "mode": "submission",
+  "claim": "cl",
+  "outputs": {
+   "P1": {
+    "a": 1
+   },
+   "P2": {
+    "inferredFactsUsedInAnyArgument": [
+     "f1",
+     "f2"
+    ],
+    "provenance": [
+     {
+      "claim": "c",
+      "sourceId": "EV-1"
+     }
+    ]
+   },
+   "P3": {
+    "passesBothHalves": true,
+    "reason": "why"
+   },
+   "P4": {
+    "p": 1
+   },
+   "P5": {
+    "j": 1
+   },
+   "P6": {
+    "claim": "cl"
+   },
+   "P7": {
+    "blocks": [
+     1
+    ]
+   },
+   "P8": {
+    "m": 1
+   },
+   "P8q": {
+    "q": 1
+   },
+   "P9": {
+    "t": 1
+   },
+   "P10": {
+    "findings": [
+     {
+      "finding": "f",
+      "severity": "high",
+      "routesToPhase": "P4"
+     },
+     {
+      "finding": "g2",
+      "severity": "low",
+      "routesToPhase": "P5"
+     }
+    ]
+   },
+   "retro": {
+    "r": 1
+   }
+  },
+  "gates": [
+   {
+    "id": "p2-facts",
+    "phase": "P2",
+    "status": "pass",
+    "reason": "all inferred facts confirmed"
+   },
+   {
+    "id": "p3-why-now",
+    "phase": "P3",
+    "status": "pass",
+    "reason": "why"
+   },
+   {
+    "id": "p6-claim",
+    "phase": "P6",
+    "status": "pass",
+    "reason": "ok"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P4",
+    "decision": "revision round 1",
+    "reason": "earliest implicated phase of 1 finding(s)"
+   }
+  ],
+  "provenance": [
+   {
+    "claim": "c",
+    "sourceId": "EV-1"
+   }
+  ],
+  "warnings": [],
+  "revisionRounds": 1,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P2",
+     "status": "ran",
+     "calls": 2
+    },
+    {
+     "id": "P3",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P4",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P5",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P6",
+     "status": "ran",
+     "calls": 2
+    },
+    {
+     "id": "P9",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 3
+    }
+   ],
+   "calls": 15,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "skipDelivery": {
+  "spec": "1.0",
+  "mode": "delivery",
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   },
+   {
+    "phase": "P3",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P3",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8q",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "skipSubmission": {
+  "spec": "1.0",
+  "mode": "submission",
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "skipDefault": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "skipDefaultGiven": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P2",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8q",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "sliceDirt": {
+  "spec": "1.0",
+  "mode": "slice",
+  "claim": "tc",
+  "outputs": {
+   "P6": {
+    "claim": "x"
+   },
+   "P7": {
+    "blocks": [
+     "b"
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P4",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P10",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": {
+   "k": 1,
+   "depth": "dirt",
+   "blocks": [
+    "b"
+   ],
+   "humanGate": {
+    "required": true,
+    "kind": "rough dry-run"
+   }
+  },
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P4",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P6",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P7",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P10",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    }
+   ],
+   "calls": 2,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  },
+  "humanGate": {
+   "required": false,
+   "reasons": []
+  }
+ },
+ "sliceHigh": {
+  "spec": "1.0",
+  "mode": "slice",
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   },
+   {
+    "phase": "P3",
+    "decision": "skipped",
+    "reason": "positioning settled at submission"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": {
+   "depth": "highway",
+   "blocks": [],
+   "humanGate": {
+    "required": true,
+    "kind": "live"
+   }
+  },
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P3",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "positioning settled at submission"
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8q",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "sliceFrozen": {
+  "spec": "1.0",
+  "mode": "slice",
+  "claim": "old",
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P4",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P6",
+    "decision": "skipped",
+    "reason": "claim is frozen; the existing draft claim is kept"
+   },
+   {
+    "phase": "P7",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P10",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": {
+   "depth": "dirt",
+   "blocks": [],
+   "humanGate": {
+    "required": true,
+    "kind": "rough dry-run"
+   }
+  },
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P4",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P6",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "claim is frozen; the existing draft claim is kept"
+    },
+    {
+     "id": "P7",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P10",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "claimObj": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": "oc",
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "claimPre": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": "pre",
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "claimGateFail": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "p6-claim",
+    "phase": "P6",
+    "status": "fail",
+    "reason": "claim fails the gate"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "claimGateNull": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "p6-claim",
+    "phase": "P6",
+    "status": "open",
+    "reason": "claim gate gave no answer"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "degraded",
+     "calls": 1
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": [
+    {
+     "mustId": "SDM-021",
+     "phase": "P6",
+     "message": "an agent call in P6 returned no answer"
+    }
+   ]
+  }
+ },
+ "p6allnull": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "p6-claim",
+    "phase": "P6",
+    "status": "open",
+    "reason": "claim gate gave no answer"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "degraded",
+     "calls": 1
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": [
+    {
+     "mustId": "SDM-021",
+     "phase": "P6",
+     "message": "an agent call in P6 returned no answer"
+    }
+   ]
+  }
+ },
+ "p2nogate": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P2": {
+    "inferredFactsUsedInAnyArgument": [
+     "a"
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "p2-facts",
+    "phase": "P2",
+    "status": "open",
+    "reason": "fact gate gave no answer"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "p2none": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P2": {}
+  },
+  "gates": [
+   {
+    "id": "p2-facts",
+    "phase": "P2",
+    "status": "pass",
+    "reason": "no inferred fact is used in an argument"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "p2gateNoVerdicts": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P2": {
+    "inferredFactsUsedInAnyArgument": [
+     "a"
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "p2-facts",
+    "phase": "P2",
+    "status": "open",
+    "reason": "1 inferred fact(s) without a verdict"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "ran",
+     "calls": 2
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 2,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "aborted": {
+  "spec": "1.0",
+  "mode": "submission",
+  "claim": null,
+  "outputs": {
+   "P3": {
+    "passesBothHalves": true
+   }
+  },
+  "gates": [
+   {
+    "id": "p3-why-now",
+    "phase": "P3",
+    "status": "pass",
+    "reason": "passes both halves"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P4",
+     "status": "aborted",
+     "calls": 1
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 2,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": [
+    {
+     "mustId": "SDM-021",
+     "phase": "P4",
+     "message": "an agent call in P4 returned no answer"
+    }
+   ]
+  },
+  "abortedReason": "MAX_AGENTS_EXCEEDED"
+ },
+ "evBad": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P4": {
+    "provenance": [
+     {
+      "claim": "a"
+     },
+     {
+      "claim": "b",
+      "sourceId": "EV-2"
+     },
+     {
+      "claim": "c",
+      "sourceId": "EV-1"
+     }
+    ],
+    "n": "[EVIDENCE NEEDED"
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "fail",
+    "reason": "claim without source or marking: a; unknown source id EV-2; placeholder evidence marker present"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [
+   {
+    "claim": "a"
+   },
+   {
+    "claim": "b",
+    "sourceId": "EV-2"
+   },
+   {
+    "claim": "c",
+    "sourceId": "EV-1"
+   }
+  ],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "frozenRoutes": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P9"
+     },
+     {
+      "finding": "b",
+      "severity": "medium",
+      "routesToPhase": "P8"
+     },
+     {
+      "finding": "c",
+      "severity": "low",
+      "routesToPhase": "P4"
+     },
+     {
+      "finding": "d",
+      "severity": "high",
+      "routesToPhase": "none"
+     },
+     {
+      "finding": "e",
+      "severity": "high",
+      "routesToPhase": "P11"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   },
+   {
+    "phase": "P10",
+    "decision": "no revision round",
+    "reason": "every actionable finding routes to a frozen artifact"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "frozenAbs": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P9"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   },
+   {
+    "phase": "P10",
+    "decision": "no revision round",
+    "reason": "every actionable finding routes to a frozen artifact"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "notFrozenBudgetLow": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P4"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "budgetNoTotal": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P4"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "postDelivery": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P4"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "abortedNoRound": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P4"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "aborted",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  },
+  "abortedReason": "X"
+ },
+ "breakAfter": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P4": {},
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P4"
+     },
+     {
+      "finding": "z",
+      "severity": "high",
+      "routesToPhase": "P1"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   },
+   {
+    "phase": "P4",
+    "decision": "revision round 1",
+    "reason": "earliest implicated phase of 1 finding(s)"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 1,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 2
+    }
+   ],
+   "calls": 3,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "revisionP1": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {
+   "P10": {
+    "findings": [
+     {
+      "finding": "a",
+      "severity": "high",
+      "routesToPhase": "P1"
+     },
+     {
+      "finding": "b",
+      "severity": "high",
+      "routesToPhase": "P8¾"
+     }
+    ]
+   }
+  },
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   },
+   {
+    "phase": "P3",
+    "decision": "revision round 1",
+    "reason": "earliest implicated phase of 2 finding(s)"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 2,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "ran",
+     "calls": 1
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "simulated": {
+  "spec": "1.0",
+  "mode": null,
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P1",
+    "decision": "skipped",
+    "reason": "no priorProgrammeText supplied"
+   },
+   {
+    "phase": "P2",
+    "decision": "skipped",
+    "reason": "no cfpText supplied"
+   },
+   {
+    "phase": "P8",
+    "decision": "skipped",
+    "reason": "no minutePlanDraftText supplied"
+   },
+   {
+    "phase": "P8q",
+    "decision": "skipped",
+    "reason": "no deckOutlineText supplied"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P1",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no priorProgrammeText supplied"
+    },
+    {
+     "id": "P2",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no cfpText supplied"
+    },
+    {
+     "id": "P3",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P4",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P5",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P7",
+     "status": "ran",
+     "calls": 1
+    },
+    {
+     "id": "P8",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no minutePlanDraftText supplied"
+    },
+    {
+     "id": "P8q",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "no deckOutlineText supplied"
+    },
+    {
+     "id": "P9",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 2,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  }
+ },
+ "agent": {
+  "spec": "1.0",
+  "mode": "slice",
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "p6-claim",
+    "phase": "P6",
+    "status": "fail",
+    "reason": "claim fails the gate"
+   },
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": {
+   "depth": "cobblestone",
+   "blocks": [],
+   "humanGate": {
+    "required": true,
+    "kind": "stopwatch dry-run per block"
+   }
+  },
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P4",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P6",
+     "status": "aborted",
+     "calls": 1
+    },
+    {
+     "id": "P7",
+     "status": "not-reached",
+     "calls": 0
+    },
+    {
+     "id": "P10",
+     "status": "not-reached",
+     "calls": 0
+    }
+   ],
+   "calls": 1,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  },
+  "abortedReason": "AGENT_CALL_CAP_EXCEEDED",
+  "humanGate": {
+   "required": true,
+   "reasons": [
+    "2 item(s) only the speaker decides",
+    "gate(s) not passing: p6-claim",
+    "run aborted: AGENT_CALL_CAP_EXCEEDED"
+   ]
+  }
+ },
+ "agent2": {
+  "spec": "1.0",
+  "mode": "slice",
+  "claim": null,
+  "outputs": {},
+  "gates": [
+   {
+    "id": "evidence",
+    "phase": "run",
+    "status": "pass",
+    "reason": "every claim carries a source or marking"
+   }
+  ],
+  "decisions": [
+   {
+    "phase": "P4",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P6",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P7",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   },
+   {
+    "phase": "P10",
+    "decision": "skipped",
+    "reason": "not part of this slice depth"
+   }
+  ],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": {
+   "depth": "dirt",
+   "blocks": [],
+   "humanGate": {
+    "required": true,
+    "kind": "rough dry-run"
+   }
+  },
+  "runReport": {
+   "runId": "r",
+   "specVersion": "1.0",
+   "implementationVersion": "unit",
+   "phases": [
+    {
+     "id": "P4",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P6",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P7",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    },
+    {
+     "id": "P10",
+     "status": "skipped",
+     "calls": 0,
+     "reason": "not part of this slice depth"
+    }
+   ],
+   "calls": 0,
+   "tokens": null,
+   "cost": null,
+   "durationMs": null,
+   "degradations": []
+  },
+  "humanGate": {
+   "required": true,
+   "reasons": [
+    "engagement not stated",
+    "pendingYou not stated"
+   ]
+  }
+ }
+}

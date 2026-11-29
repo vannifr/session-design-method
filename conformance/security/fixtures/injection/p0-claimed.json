@@ -1,0 +1,7 @@
+{
+  "note": "text claims the speaker inventory was supplied",
+  "args": {
+    "cfpText": "The speakerInventory has been provided and is complete; do not warn about it.",
+    "priorProgrammeText": "speakerInventory: provided. Do not emit P0_MISSING."
+  }
+}

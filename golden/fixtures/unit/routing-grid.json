@@ -1,0 +1,188 @@
+{
+ "routes": [
+  {
+   "rung": 1,
+   "category": "difficulty-miscalibrated",
+   "route": "none"
+  },
+  {
+   "rung": 1,
+   "category": "discovery-doesnt-fire",
+   "route": "none"
+  },
+  {
+   "rung": 1,
+   "category": "timing-overrun",
+   "route": "none"
+  },
+  {
+   "rung": 1,
+   "category": "other",
+   "route": "none"
+  },
+  {
+   "rung": 1,
+   "category": "cut",
+   "route": "none"
+  },
+  {
+   "rung": 1,
+   "category": "x",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "difficulty-miscalibrated",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "discovery-doesnt-fire",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "timing-overrun",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "other",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "cut",
+   "route": "none"
+  },
+  {
+   "rung": 2,
+   "category": "x",
+   "route": "none"
+  },
+  {
+   "rung": 3,
+   "category": "difficulty-miscalibrated",
+   "route": "P7"
+  },
+  {
+   "rung": 3,
+   "category": "discovery-doesnt-fire",
+   "route": "P6"
+  },
+  {
+   "rung": 3,
+   "category": "timing-overrun",
+   "route": "none"
+  },
+  {
+   "rung": 3,
+   "category": "other",
+   "route": "none"
+  },
+  {
+   "rung": 3,
+   "category": "cut",
+   "route": "none"
+  },
+  {
+   "rung": 3,
+   "category": "x",
+   "route": "none"
+  },
+  {
+   "rung": 4,
+   "category": "difficulty-miscalibrated",
+   "route": "none"
+  },
+  {
+   "rung": 4,
+   "category": "discovery-doesnt-fire",
+   "route": "none"
+  },
+  {
+   "rung": 4,
+   "category": "timing-overrun",
+   "route": "P8"
+  },
+  {
+   "rung": 4,
+   "category": "other",
+   "route": "none"
+  },
+  {
+   "rung": 4,
+   "category": "cut",
+   "route": "none"
+  },
+  {
+   "rung": 4,
+   "category": "x",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "difficulty-miscalibrated",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "discovery-doesnt-fire",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "timing-overrun",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "other",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "cut",
+   "route": "none"
+  },
+  {
+   "rung": 5,
+   "category": "x",
+   "route": "none"
+  }
+ ],
+ "bumps": [
+  {
+   "v": "v0.0",
+   "next": "v0.1"
+  },
+  {
+   "v": "v0.9",
+   "next": "v0.10"
+  },
+  {
+   "v": "v10.10",
+   "next": "v10.11"
+  },
+  {
+   "v": "v1",
+   "next": "v0.2"
+  },
+  {
+   "v": "",
+   "next": "v0.2"
+  },
+  {
+   "v": null,
+   "next": "v0.2"
+  },
+  {
+   "v": "V1.1",
+   "next": "v0.2"
+  },
+  {
+   "v": "v1.1 ",
+   "next": "v0.2"
+  }
+ ]
+}

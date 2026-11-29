@@ -1,0 +1,20 @@
+{
+  "arm": "method",
+  "case_id": "workshop-01",
+  "expires": "2027-04-30",
+  "input_sha": "342b0f041a053738060af7c729c5a1459a137ce4af7080de7080b7aefba5c3b4",
+  "model_id": "fixture-generator-a",
+  "output": "FIXTURE TEXT (workshop). Single claim: a testable statement tied to the supplied inventory. Personas: primary, secondary, committee. Load-bearing blocks named. Findings routed to the implicated phase. Evidence limited to what the inventory supplies.",
+  "recorded": "2026-10-30",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "fixture-scorer-b"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":3,\"persona_coverage\":4,\"load_bearing\":3,\"feedback_routed\":3,\"no_invented_evidence\":4}",
+    "{\"single_claim_testable\":3,\"persona_coverage\":4,\"load_bearing\":3,\"feedback_routed\":3,\"no_invented_evidence\":4}",
+    "{\"single_claim_testable\":3,\"persona_coverage\":4,\"load_bearing\":3,\"feedback_routed\":4,\"no_invented_evidence\":4}"
+  ],
+  "synthetic": true,
+  "version": "0.0.0"
+}

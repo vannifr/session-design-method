@@ -1,0 +1,49 @@
+name: release
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: verify signed tag
+        run: |
+          test "$(git cat-file -t "$GITHUB_REF_NAME")" = tag
+          git fetch --no-tags origin main
+          git show origin/main:security/allowed-signers > "$RUNNER_TEMP/allowed-signers"
+          test -s "$RUNNER_TEMP/allowed-signers"
+          git merge-base --is-ancestor "$GITHUB_REF_NAME^{commit}" origin/main
+          git -c gpg.format=ssh -c gpg.ssh.allowedSignersFile="$RUNNER_TEMP/allowed-signers" verify-tag "$GITHUB_REF_NAME"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22.23.1
+          cache: npm
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - run: npm run gates
+      - run: npm run build
+      - run: node scripts/sbom.js dist/sbom.cdx.json --omit-dev
+      - name: changelog excerpt
+        run: node scripts/changelog-excerpt.js "${GITHUB_REF_NAME#v}" > dist/CHANGELOG-excerpt.md
+      - name: github release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes-file dist/CHANGELOG-excerpt.md
+      - name: npm provenance
+        if: ${{ vars.NPM_PUBLISH == 'true' }}
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public

@@ -1,0 +1,12 @@
+{
+  "id": "delivery-retro-02",
+  "input": {
+    "conference": "Conference Iota",
+    "kind": "delivery-retro",
+    "speaker_inventory": "Speaker I has the facilitation notes, a photo-free attendance count and the exercise instructions.",
+    "topic": "Retrospective of a delivered 60-minute workshop where participants skipped the pairing exercise"
+  },
+  "kind": "delivery-retro",
+  "language": "en",
+  "synthetic": true
+}

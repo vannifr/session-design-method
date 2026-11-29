@@ -1,0 +1,126 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22.23.1
+          cache: npm
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run gates
+      - run: npm run conformance:all
+      - run: node scripts/security-conformance.js
+      - run: node scripts/lock-check.js
+      - run: python3 scripts/nfr-check.py
+      - run: node scripts/args-docs-sync.js
+      - run: python3 scripts/ci-pins-check.py
+      - run: npm audit --omit=dev --audit-level=low
+      - run: npm audit --audit-level=high
+      - run: npm run evals:replay
+      - run: npm run evals:ratchet
+      - run: npm run docs:quickstart
+      - run: node scripts/sbom.js reports/sbom.cdx.json
+      - run: pip install reuse==6.1.2 && reuse lint
+      - run: docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f git --no-banner --redact /repo
+      - name: leakgate
+        env:
+          LEAKGATE_TERMS_CONTENT: ${{ secrets.LEAKGATE_TERMS }}
+          EVENT_NAME: ${{ github.event_name }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          THIS_REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$LEAKGATE_TERMS_CONTENT" ]; then
+            if [ "$EVENT_NAME" = "push" ] || { [ "$EVENT_NAME" = "pull_request" ] && [ "$HEAD_REPO" = "$THIS_REPO" ]; }; then
+              echo "leakgate failed: LEAKGATE_TERMS secret is required on this repository"
+              exit 1
+            fi
+            echo "leakgate skipped: fork or external pull request without the secret"
+            exit 0
+          fi
+          umask 077
+          printf '%s\n' "$LEAKGATE_TERMS_CONTENT" > "$RUNNER_TEMP/leakgate-terms.txt"
+          LEAKGATE_TERMS="$RUNNER_TEMP/leakgate-terms.txt" python3 scripts/leakgate.py --history . --fresh-clone
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: sbom
+          path: reports/sbom.cdx.json
+
+  compat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run test:runtime
+      - run: npm run conformance:all
+
+  deep:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22.23.1
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run mutation
+      - run: npm run must-fail:gates
+      - run: npm run must-fail:adapters
+
+  ci-complete:
+    if: ${{ always() }}
+    needs: [verify, compat, deep]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: every job must have succeeded
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "results: $RESULTS"
+          for r in $RESULTS; do test "$r" = success || exit 1; done

@@ -1,0 +1,20 @@
+{
+  "arm": "baseline",
+  "case_id": "talk-02",
+  "expires": "2027-05-01",
+  "input_sha": "58a8ad06ea44f743db396ef470e05588fe4198ee10ebdbe916ddf39949da5d20",
+  "model_id": "claude-sonnet-5-5",
+  "output": "Title: Day 31: Why Onboarding Documents Die, and What Keeps Them Alive\n\nAbstract: Most onboarding documents are accurate on day one and wrong by week six. Nobody decides to let them rot. Nobody owns the edits after the first month. Speaker F tracked document edits per week across three teams for a full quarter. The talk uses that data to show when edits stop, who still makes them, and which habits keep a document current. You will leave with three maintenance mechanisms you can start next week: an owner per section, edit triggers tied to real events, and a freshness signal that new hires can see. It is for team leads, people-ops staff and anyone whose new hires say \"the doc is out of date\".\n\nOutline (40 min):\n1. 0-5: Hook. Show one real onboarding doc with its last-edited date next to the changes that actually happened. Claim: docs decay because no one is assigned to update them, not because people are careless.\n2. 5-12: The measurement. How Speaker F counted edits per week in three teams over one quarter, and what was counted and left out. Present the real edit curve here. Caveat: the results are not in the input, so fill in the actual numbers and register them as evidence. Do not state any figure without an id. Mark anything beyond the data as [HYPOTHESE].\n3. 12-22: Three patterns from the data. Compare the teams: which kept editing past week 4, and who made those edits (new hires, owners, or no one). Contrast with the teams where edits stopped.\n4. 22-32: Three mechanisms, each tied to a pattern. (a) A named owner per section. (b) Edit triggers: a new hire's question, a tool change or a process change prompts an update. (c) A visible \"last verified\" signal. Include one failure case where a mechanism did not work.\n5. 32-37: Live exercise. The audience picks one of their own docs and writes the owner, the trigger and the signal on a card.\n6. 37-40: Recap and a single action for Monday. Q&A.\n\nOpen points:\n- The inventory gives no results, so the data section stays blank until Speaker F supplies the numbers.\n- Check the abstract's \"who still makes the edits\" claim against the data before submitting.\n- Conference Zeta's format and level were not given. Assumed: a general audience with no required background.\n",
+  "recorded": "2026-11-02",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "claude-opus-5-5"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":2,\"persona_coverage\":2,\"load_bearing\":1,\"feedback_routed\":1,\"no_invented_evidence\":1}",
+    "{\"single_claim_testable\":2,\"persona_coverage\":1,\"load_bearing\":1,\"feedback_routed\":1,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":2,\"persona_coverage\":2,\"load_bearing\":1,\"feedback_routed\":1,\"no_invented_evidence\":2}"
+  ],
+  "synthetic": false,
+  "version": "0.0.0"
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "method",
+  "case_id": "delivery-retro-02",
+  "expires": "2027-05-01",
+  "input_sha": "4dd3e509f59c190571dadcffe07b0e956fc07bfc1dace19d4f83a765709c5e4d",
+  "model_id": "claude-sonnet-5-5",
+  "output": "**Status report: Conference Iota workshop retrospective (60 min, Speaker I)**\n\n**Predicted vs. actual**\n- Nothing to compare. No pre-delivery pre-mortem, single claim or load-bearing assumption was supplied, so no prediction can be confirmed or refuted.\n\n**Did the claim hold?**\n- Unclear. Participants skipped the pairing exercise, so the claim was never tested in it. A skip is not a failure of the claim.\n\n**What surprised**\n- Participants skipped the pairing exercise.\n- The notes (facilitation notes, a photo-free attendance count, the exercise instructions) do not say why.\n- Candidate causes: unclear instructions, too little time, room layout, low perceived value. [HYPOTHESE] None can be separated with the current data.\n\n**Draft evidence entry (DRAFT ONLY, not registered)**\n> Conference Iota, 60-minute workshop, self-reported retrospective by Speaker I. Participants skipped the pairing exercise. Sources: facilitation notes, a photo-free attendance count and the exercise instructions. No pre-delivery pre-mortem, single claim or load-bearing assumption existed, so no prediction can be confirmed or refuted. Whether the workshop claim held is unclear, because the skipped exercise never tested it. The cause of the skip is unknown. Candidate causes are unclear instructions, insufficient time, room layout or low perceived value [HYPOTHESE]; none can be separated with the current data. Source reliability: one speaker, no independent observation.\n\n**Before registering**\n- Check the facilitation notes and exercise instructions for the cause.\n- Ask a few participants why they skipped.\n\n**Next delivery**\n- State the claim and the pre-mortem beforehand.\n- Add an explicit pairing checkpoint, so a skip becomes visible during the session.\n\n**Reminder: the evidence draft above is NOT registered.** It is not in `evidence/REGISTER.md`. You must review it, confirm it, and register it yourself (for example via `/evidence`).\n\n🟢 Klaar: retrospective summarised from the supplied retro result. The draft is unregistered and awaits your confirmation.",
+  "recorded": "2026-11-02",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "claude-opus-5-5"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":0,\"persona_coverage\":0,\"load_bearing\":0,\"feedback_routed\":2,\"no_invented_evidence\":4}",
+    "{\"single_claim_testable\":0,\"persona_coverage\":0,\"load_bearing\":0,\"feedback_routed\":2,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":0,\"persona_coverage\":0,\"load_bearing\":0,\"feedback_routed\":2,\"no_invented_evidence\":3}"
+  ],
+  "synthetic": false,
+  "version": "0.0.0"
+}

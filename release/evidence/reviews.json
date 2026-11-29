@@ -1,0 +1,36 @@
+{
+  "reviews": [
+    {
+      "family": "opus",
+      "reviewer": "verify-work",
+      "report": "release/evidence/review-opus-2.md",
+      "verdict": "fail",
+      "sha": "c23b47fbc073fa3c60459b39fadfca67a82f9e31",
+      "note": "superseded: reviewed an earlier sha, or a sha from the earlier private history; does not count for the release gate"
+    },
+    {
+      "family": "opus",
+      "reviewer": "verify-work",
+      "report": "release/evidence/review-opus-3.md",
+      "verdict": "fail",
+      "sha": "2829dcda64784c344a85f0530854e333d3550888",
+      "note": "superseded: reviewed an earlier sha, or a sha from the earlier private history; does not count for the release gate"
+    },
+    {
+      "family": "opus",
+      "reviewer": "verify-work",
+      "report": "release/evidence/review-opus-5.md",
+      "verdict": "pass",
+      "sha": "f38e1d20dfd862b37aca86852a72a8708f138928",
+      "note": "superseded: reviewed an earlier sha, or a sha from the earlier private history; does not count for the release gate"
+    },
+    {
+      "family": "second-opinion",
+      "reviewer": "second-opinion",
+      "report": "release/evidence/review-second-6.md",
+      "verdict": "pass",
+      "sha": "f38e1d20dfd862b37aca86852a72a8708f138928",
+      "note": "superseded: reviewed an earlier sha, or a sha from the earlier private history; does not count for the release gate"
+    }
+  ]
+}

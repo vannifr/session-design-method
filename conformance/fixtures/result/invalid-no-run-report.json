@@ -1,0 +1,60 @@
+{
+  "spec": "1.0",
+  "mode": null,
+  "claim": "one claim",
+  "outputs": {
+    "P1": {},
+    "P2": {
+      "inferredFactsUsedInAnyArgument": []
+    },
+    "P3": {
+      "passesBothHalves": true
+    },
+    "P4": {},
+    "P5": {},
+    "P6": {
+      "claim": "one claim"
+    },
+    "P7": {
+      "blocks": []
+    },
+    "P8": {},
+    "P8q": {},
+    "P9": {},
+    "P10": {
+      "findings": []
+    }
+  },
+  "gates": [
+    {
+      "id": "p2-facts",
+      "phase": "P2",
+      "status": "pass",
+      "reason": "no inferred fact is used in an argument"
+    },
+    {
+      "id": "p3-why-now",
+      "phase": "P3",
+      "status": "pass",
+      "reason": "passes both halves"
+    },
+    {
+      "id": "p6-claim",
+      "phase": "P6",
+      "status": "pass",
+      "reason": "no reason given"
+    },
+    {
+      "id": "evidence",
+      "phase": "run",
+      "status": "pass",
+      "reason": "every claim carries a source or marking"
+    }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null
+}

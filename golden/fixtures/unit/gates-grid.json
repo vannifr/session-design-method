@@ -1,0 +1,2834 @@
+[
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": false,
+   "reasons": [],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "none",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "dirt",
+  "engagement": "x",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "none",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "cobblestone",
+  "engagement": "x",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "none",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "asphalt",
+  "engagement": "x",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth asphalt always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "none",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: block b1 lacks the cobblestone fields",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "highway",
+  "engagement": "x",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth highway always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "booking",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "cfp",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "none",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 0,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 0,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 0 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 3,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 3,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 3 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 4,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 4,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 5,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 5,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 6,
+  "pending": 0,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)"
+   ],
+   "carriedMarkers": []
+  }
+ },
+ {
+  "depth": "bogus",
+  "engagement": "x",
+  "n": 6,
+  "pending": 1,
+  "result": {
+   "required": true,
+   "reasons": [
+    "depth bogus always needs the speaker",
+    "whole route not shown: 6 blocks, expected 4 to 5",
+    "args.engagement not stated (booking, cfp or none)",
+    "You item invalid (unknown kind or not an object)"
+   ],
+   "carriedMarkers": []
+  }
+ }
+]

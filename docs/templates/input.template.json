@@ -1,0 +1,22 @@
+{
+  "cfpText": "REPLACE: paste the call for proposals text",
+  "conferenceName": "REPLACE: conference name",
+  "format": "talk",
+  "mode": "submission",
+  "language": "en",
+  "priorProgrammeText": "REPLACE: previous edition programme, or delete this field",
+  "speakerInventory": {
+    "deepExpertise": ["REPLACE: what you know first-hand, and where you learned it"],
+    "credentialsAndCommunityStanding": ["REPLACE: roles and communities you can name"],
+    "firstHandStories": ["REPLACE: one story from your own work that you can tell"],
+    "priorSessionInventory": ["REPLACE: talks you gave: title, audience, year"],
+    "deliveryMethodologyInHabitualUse": ["REPLACE: how you usually deliver"],
+    "assetsAndAccess": ["REPLACE: data, tools or people you can show or reach"],
+    "constraints": {
+      "productionLanguages": "REPLACE",
+      "comprehensionLanguages": "REPLACE"
+    },
+    "businessSituation": ["REPLACE: what you want from the session"],
+    "ipHygiene": ["REPLACE: what you may not show"]
+  }
+}

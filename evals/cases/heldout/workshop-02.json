@@ -1,0 +1,12 @@
+{
+  "id": "workshop-02",
+  "input": {
+    "conference": "Conference Eta",
+    "kind": "workshop",
+    "speaker_inventory": "Speaker G facilitated nine reviews and kept anonymised action-item outcomes.",
+    "topic": "A half-day workshop on running blameless reviews for a platform team"
+  },
+  "kind": "workshop",
+  "language": "en",
+  "synthetic": true
+}

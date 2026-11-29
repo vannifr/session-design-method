@@ -1,0 +1,20 @@
+{
+  "arm": "baseline",
+  "case_id": "slice-dirt-02",
+  "expires": "2027-04-30",
+  "input_sha": "b39c02c8de80b604c735a95cc086828aa0ac610f0442b168e83229cdf14ee94c",
+  "model_id": "fixture-generator-a",
+  "output": "FIXTURE TEXT (slice-dirt). A general outline of the topic without a stated claim, personas or routing.",
+  "recorded": "2026-10-30",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "fixture-scorer-b"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":3,\"persona_coverage\":1,\"load_bearing\":2,\"feedback_routed\":1,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":3,\"persona_coverage\":1,\"load_bearing\":2,\"feedback_routed\":1,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":3,\"persona_coverage\":1,\"load_bearing\":2,\"feedback_routed\":1,\"no_invented_evidence\":3}"
+  ],
+  "synthetic": true,
+  "version": "0.0.0"
+}

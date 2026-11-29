@@ -1,0 +1,17 @@
+{
+  "author-credit": {
+    "by": "vannifr",
+    "date": "2026-11-01",
+    "note": "Author credited by the public handle only; no real name in the repository."
+  },
+  "traceability-check": {
+    "by": "vannifr",
+    "date": "2026-11-01",
+    "note": "Working tree and fresh-clone history show one identity (public handle, noreply address), one timezone, no trailers, no tags."
+  },
+  "demo-readthrough": {
+    "by": "vannifr",
+    "date": "2026-11-02",
+    "note": "Demo README before/after read through and understood by the author."
+  }
+}

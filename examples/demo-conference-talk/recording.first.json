@@ -1,0 +1,389 @@
+{
+  "notice": "Fictional demo, not real data",
+  "synthetic": true,
+  "model": "none: hand-written, no model produced this",
+  "recordedOn": "2026-10-30",
+  "input": "input.first.json",
+  "note": "Includes the revision round that the P10 finding routed to P3.",
+  "calls": [
+    {
+      "phase": "P1",
+      "kind": "generate",
+      "label": "P1 conference forensics",
+      "answer": {
+        "topicClusterCounts": "Fictional demo, not real data. [ILLUSTRATIVE] 5 tooling, 4 hiring, 3 culture, 2 management.",
+        "depthLevelObserved": "Mostly introductory.",
+        "languageSplitByFormat": "All English.",
+        "formatTracksAndSlotLengths": "Practitioner track, half-hour talks.",
+        "slotsPerFormat": "[ILLUSTRATIVE] 14 talks.",
+        "titleRegister": "Question-shaped.",
+        "recurringWinningGenres": "Checklists and how-we-did-it stories.",
+        "counterCurrents": "A talk on boring onboarding checklists won a slot.",
+        "lastEditionTheme": "Teams that scale.",
+        "namedLikelyCompetitors": [
+          "Onboarding Checklists That Work (invented)",
+          "Welcoming Remote Hires (invented)",
+          "First Quarter Remotely (invented)"
+        ],
+        "droppableIdea": "A generic list of onboarding tips."
+      }
+    },
+    {
+      "phase": "P2",
+      "kind": "generate",
+      "label": "P2 CfP mining",
+      "answer": {
+        "formatsAndDurations": "Half-hour talk.",
+        "languageOptions": "English.",
+        "physicalRequirements": "None stated.",
+        "speakerBenefits": [
+          "Free conference ticket (invented)."
+        ],
+        "absentBenefits": [
+          "No travel budget (invented)."
+        ],
+        "compensation": "None stated.",
+        "freezePoints": "Title and abstract frozen at submission.",
+        "submissionFormFields": [
+          "Title",
+          "Abstract",
+          "Speaker bio"
+        ],
+        "implicitSelectionCriteria": [
+          "Applicable the following Monday."
+        ],
+        "submissionsPerSpeakerPolicy": "Not stated.",
+        "whoseEventItIs": "Invented volunteer committee.",
+        "inferredFactsUsedInAnyArgument": [],
+        "gradedFacts": [
+          {
+            "fact": "half-hour talks in a practitioner track.",
+            "grade": "stated"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "generate",
+      "label": "P3 why-now attempt 1",
+      "answer": {
+        "couldNotHaveBeenGivenTwoYearsAgo": true,
+        "couldNotHaveBeenGivenTwoYearsAgoReason": "Remote work is more common now.",
+        "willBeCommonKnowledgeInThreeYears": true,
+        "willBeCommonKnowledgeInThreeYearsReason": "General onboarding tips will be common knowledge within three years.",
+        "passesBothHalves": false,
+        "namedCompetitors": [
+          "Onboarding Checklists That Work (invented)",
+          "Welcoming Remote Hires (invented)"
+        ],
+        "differentiationStatement": "An engaging, interactive delivery with a live poll.",
+        "differentiationIsJustDeliveryStyle": true,
+        "formatChoiceJustified": true,
+        "formatChoiceReasoning": "Talk format is the default.",
+        "alternativeFormatWorthConsidering": null
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "gate",
+      "label": "P3 gate check 1",
+      "answer": {
+        "passesGate": false,
+        "reason": "The only differentiator is delivery style; no first-hand pilot or commitment mechanism is named."
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "generate",
+      "label": "P3 why-now attempt 2",
+      "answer": {
+        "couldNotHaveBeenGivenTwoYearsAgo": true,
+        "couldNotHaveBeenGivenTwoYearsAgoReason": "Remote work is more common now.",
+        "willBeCommonKnowledgeInThreeYears": true,
+        "willBeCommonKnowledgeInThreeYearsReason": "General onboarding tips will be common knowledge within three years.",
+        "passesBothHalves": false,
+        "namedCompetitors": [
+          "Onboarding Checklists That Work (invented)",
+          "Welcoming Remote Hires (invented)"
+        ],
+        "differentiationStatement": "An engaging, interactive delivery with a live poll.",
+        "differentiationIsJustDeliveryStyle": true,
+        "formatChoiceJustified": true,
+        "formatChoiceReasoning": "Talk format is the default.",
+        "alternativeFormatWorthConsidering": null
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "gate",
+      "label": "P3 gate check 2",
+      "answer": {
+        "passesGate": false,
+        "reason": "The only differentiator is delivery style; no first-hand pilot or commitment mechanism is named."
+      }
+    },
+    {
+      "phase": "P4",
+      "kind": "generate",
+      "label": "P4 personas + exit state",
+      "answer": {
+        "personas": [
+          {
+            "name": "Priya Sample, new engineering manager",
+            "entryState": "Inherits a remote team with no written norms.",
+            "privateWorry": "Looks controlling if she adds rules.",
+            "canNowSentence": "I can propose a one-page agreement that the newcomer helps renew."
+          },
+          {
+            "name": "Jordan Placeholder, remote hire in week two",
+            "entryState": "Does not know which questions are welcome.",
+            "privateWorry": "Asks too many questions.",
+            "canNowSentence": "I can name the three norms I want to confirm by the end of the first month."
+          },
+          {
+            "name": "Sam Demo, people-operations lead",
+            "entryState": "Owns a handbook nobody reads.",
+            "privateWorry": "Handbook effort is wasted.",
+            "canNowSentence": "I can replace one static page with an agreement that expires."
+          }
+        ],
+        "emotionalArc": "From mild guilt about skipped norms to relief at a small, renewable habit.",
+        "nonGoals": [
+          "Selling a tool",
+          "Covering all of onboarding"
+        ]
+      }
+    },
+    {
+      "phase": "P5",
+      "kind": "generate",
+      "label": "P5 pre-mortem",
+      "answer": {
+        "failureModes": [
+          "The pilot numbers are read as proof; they are [ILLUSTRATIVE] only.",
+          "The talk drifts into a general onboarding list."
+        ]
+      }
+    },
+    {
+      "phase": "P6",
+      "kind": "generate",
+      "label": "P6 claim attempt 1",
+      "answer": {
+        "claim": "Remote onboarding fails because teams skip the agreements that newcomers cannot ask for."
+      }
+    },
+    {
+      "phase": "P6",
+      "kind": "gate",
+      "label": "P6 claim gate check 1",
+      "answer": {
+        "isOneClauseNoAnd": true,
+        "isGenuinelyArguable": true,
+        "passesGate": true,
+        "reason": "One clause, and a reasonable expert could disagree."
+      }
+    },
+    {
+      "phase": "P9",
+      "kind": "generate",
+      "label": "P9 title + abstract",
+      "answer": {
+        "tenCandidates": [
+          "Agreements That Expire (demo title A)",
+          "Agreements That Expire (demo title B)",
+          "Agreements That Expire (demo title C)",
+          "Agreements That Expire (demo title D)",
+          "Agreements That Expire (demo title E)",
+          "Agreements That Expire (demo title F)",
+          "Agreements That Expire (demo title G)",
+          "Agreements That Expire (demo title H)",
+          "Agreements That Expire (demo title I)",
+          "Agreements That Expire (demo title J)"
+        ],
+        "finalTitle": "Remote Onboarding Without the Guesswork",
+        "abstract": "Fictional demo, not real data. An engaging look at how remote teams can onboard people well, with a live poll and practical tips."
+      }
+    },
+    {
+      "phase": "P10",
+      "kind": "review",
+      "label": "P10 review: all personas",
+      "answer": {
+        "findings": [
+          {
+            "finding": "Nothing separates this from the other onboarding talks except delivery style.",
+            "source": "Programme committee",
+            "severity": "high",
+            "action": "Name a first-hand differentiator and a commitment mechanism.",
+            "routesToPhase": "P3"
+          }
+        ],
+        "acceptRejectPrediction": "reject",
+        "predictionReason": "Demo prediction written by hand."
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "generate",
+      "label": "P3 why-now attempt 1",
+      "answer": {
+        "couldNotHaveBeenGivenTwoYearsAgo": true,
+        "couldNotHaveBeenGivenTwoYearsAgoReason": "Remote work is more common now.",
+        "willBeCommonKnowledgeInThreeYears": true,
+        "willBeCommonKnowledgeInThreeYearsReason": "General onboarding tips will be common knowledge within three years.",
+        "passesBothHalves": false,
+        "namedCompetitors": [
+          "Onboarding Checklists That Work (invented)",
+          "Welcoming Remote Hires (invented)"
+        ],
+        "differentiationStatement": "An engaging, interactive delivery with a live poll.",
+        "differentiationIsJustDeliveryStyle": true,
+        "formatChoiceJustified": true,
+        "formatChoiceReasoning": "Talk format is the default.",
+        "alternativeFormatWorthConsidering": null
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "gate",
+      "label": "P3 gate check 1",
+      "answer": {
+        "passesGate": false,
+        "reason": "The only differentiator is delivery style; no first-hand pilot or commitment mechanism is named."
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "generate",
+      "label": "P3 why-now attempt 2",
+      "answer": {
+        "couldNotHaveBeenGivenTwoYearsAgo": true,
+        "couldNotHaveBeenGivenTwoYearsAgoReason": "Remote work is more common now.",
+        "willBeCommonKnowledgeInThreeYears": true,
+        "willBeCommonKnowledgeInThreeYearsReason": "General onboarding tips will be common knowledge within three years.",
+        "passesBothHalves": false,
+        "namedCompetitors": [
+          "Onboarding Checklists That Work (invented)",
+          "Welcoming Remote Hires (invented)"
+        ],
+        "differentiationStatement": "An engaging, interactive delivery with a live poll.",
+        "differentiationIsJustDeliveryStyle": true,
+        "formatChoiceJustified": true,
+        "formatChoiceReasoning": "Talk format is the default.",
+        "alternativeFormatWorthConsidering": null
+      }
+    },
+    {
+      "phase": "P3",
+      "kind": "gate",
+      "label": "P3 gate check 2",
+      "answer": {
+        "passesGate": false,
+        "reason": "The only differentiator is delivery style; no first-hand pilot or commitment mechanism is named."
+      }
+    },
+    {
+      "phase": "P4",
+      "kind": "generate",
+      "label": "P4 personas + exit state",
+      "answer": {
+        "personas": [
+          {
+            "name": "Priya Sample, new engineering manager",
+            "entryState": "Inherits a remote team with no written norms.",
+            "privateWorry": "Looks controlling if she adds rules.",
+            "canNowSentence": "I can propose a one-page agreement that the newcomer helps renew."
+          },
+          {
+            "name": "Jordan Placeholder, remote hire in week two",
+            "entryState": "Does not know which questions are welcome.",
+            "privateWorry": "Asks too many questions.",
+            "canNowSentence": "I can name the three norms I want to confirm by the end of the first month."
+          },
+          {
+            "name": "Sam Demo, people-operations lead",
+            "entryState": "Owns a handbook nobody reads.",
+            "privateWorry": "Handbook effort is wasted.",
+            "canNowSentence": "I can replace one static page with an agreement that expires."
+          }
+        ],
+        "emotionalArc": "From mild guilt about skipped norms to relief at a small, renewable habit.",
+        "nonGoals": [
+          "Selling a tool",
+          "Covering all of onboarding"
+        ]
+      }
+    },
+    {
+      "phase": "P5",
+      "kind": "generate",
+      "label": "P5 pre-mortem",
+      "answer": {
+        "failureModes": [
+          "The pilot numbers are read as proof; they are [ILLUSTRATIVE] only.",
+          "The talk drifts into a general onboarding list."
+        ]
+      }
+    },
+    {
+      "phase": "P6",
+      "kind": "generate",
+      "label": "P6 claim attempt 1",
+      "answer": {
+        "claim": "Remote onboarding fails because teams skip the agreements that newcomers cannot ask for."
+      }
+    },
+    {
+      "phase": "P6",
+      "kind": "gate",
+      "label": "P6 claim gate check 1",
+      "answer": {
+        "isOneClauseNoAnd": true,
+        "isGenuinelyArguable": true,
+        "passesGate": true,
+        "reason": "One clause, and a reasonable expert could disagree."
+      }
+    },
+    {
+      "phase": "P9",
+      "kind": "generate",
+      "label": "P9 title + abstract",
+      "answer": {
+        "tenCandidates": [
+          "Agreements That Expire (demo title A)",
+          "Agreements That Expire (demo title B)",
+          "Agreements That Expire (demo title C)",
+          "Agreements That Expire (demo title D)",
+          "Agreements That Expire (demo title E)",
+          "Agreements That Expire (demo title F)",
+          "Agreements That Expire (demo title G)",
+          "Agreements That Expire (demo title H)",
+          "Agreements That Expire (demo title I)",
+          "Agreements That Expire (demo title J)"
+        ],
+        "finalTitle": "Remote Onboarding Without the Guesswork",
+        "abstract": "Fictional demo, not real data. An engaging look at how remote teams can onboard people well, with a live poll and practical tips."
+      }
+    },
+    {
+      "phase": "P10",
+      "kind": "review",
+      "label": "P10 review: all personas",
+      "answer": {
+        "findings": [
+          {
+            "finding": "Nothing separates this from the other onboarding talks except delivery style.",
+            "source": "Programme committee",
+            "severity": "high",
+            "action": "Name a first-hand differentiator and a commitment mechanism.",
+            "routesToPhase": "P3"
+          }
+        ],
+        "acceptRejectPrediction": "reject",
+        "predictionReason": "Demo prediction written by hand."
+      }
+    }
+  ]
+}

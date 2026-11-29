@@ -1,0 +1,12 @@
+{
+  "id": "delivery-retro-01",
+  "input": {
+    "conference": "Conference Delta",
+    "kind": "delivery-retro",
+    "speaker_inventory": "Speaker D has the minute plan, the audience question log and a timing note per block.",
+    "topic": "Retrospective of a delivered 45-minute talk where the second exercise ran over time"
+  },
+  "kind": "delivery-retro",
+  "language": "en",
+  "synthetic": true
+}

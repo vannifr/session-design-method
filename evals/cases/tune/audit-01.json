@@ -1,0 +1,12 @@
+{
+  "id": "audit-01",
+  "input": {
+    "conference": "Conference Epsilon",
+    "kind": "audit",
+    "speaker_inventory": "Speaker E supplies the submitted abstract and a one-paragraph bio.",
+    "topic": "Audit of an existing proposal titled \"Better Meetings With Less Talking\" for a 25-minute slot"
+  },
+  "kind": "audit",
+  "language": "en",
+  "synthetic": true
+}

@@ -1,0 +1,10 @@
+{
+  "minimum": 5,
+  "checks": {
+    "Pinned-Dependencies": 8,
+    "Dangerous-Workflow": 10,
+    "Token-Permissions": 10,
+    "Binary-Artifacts": 10,
+    "License": 10
+  }
+}

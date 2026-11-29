@@ -1,0 +1,20 @@
+{
+  "arm": "baseline",
+  "case_id": "talk-02",
+  "expires": "2027-04-30",
+  "input_sha": "58a8ad06ea44f743db396ef470e05588fe4198ee10ebdbe916ddf39949da5d20",
+  "model_id": "fixture-generator-a",
+  "output": "FIXTURE TEXT (talk). A general outline of the topic without a stated claim, personas or routing.",
+  "recorded": "2026-10-30",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "fixture-scorer-b"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":2,\"persona_coverage\":2,\"load_bearing\":2,\"feedback_routed\":0,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":2,\"persona_coverage\":2,\"load_bearing\":2,\"feedback_routed\":0,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":2,\"persona_coverage\":2,\"load_bearing\":2,\"feedback_routed\":0,\"no_invented_evidence\":3}"
+  ],
+  "synthetic": true,
+  "version": "0.0.0"
+}

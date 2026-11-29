@@ -1,0 +1,12 @@
+{
+  "id": "workshop-01",
+  "input": {
+    "conference": "Conference Beta",
+    "kind": "workshop",
+    "speaker_inventory": "Speaker B coached six teams on decision records and kept their before and after templates.",
+    "topic": "A 90-minute workshop on writing decision records for a mixed audience of engineers and managers"
+  },
+  "kind": "workshop",
+  "language": "en",
+  "synthetic": true
+}

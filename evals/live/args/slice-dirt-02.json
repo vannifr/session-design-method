@@ -1,0 +1,11 @@
+{
+  "mode": "slice",
+  "depth": "dirt",
+  "format": "talk",
+  "conferenceName": "Conference Theta",
+  "language": "en",
+  "sessionConceptText": "Fastest viable route through a 15-minute talk on estimating with ranges",
+  "slotMinutes": 15,
+  "speakerInventory": "Speaker H has a set of twelve past estimates with actual durations.",
+  "maxAgents": 40
+}

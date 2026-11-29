@@ -1,0 +1,9 @@
+{
+  "speakerInventory": "inventory",
+  "mode": "slice",
+  "depth": "dirt",
+  "autonomous": true,
+  "engagement": "booking",
+  "pendingYou": [],
+  "maxAgents": 6
+}

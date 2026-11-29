@@ -1,0 +1,12 @@
+{
+  "id": "talk-01",
+  "input": {
+    "conference": "Conference Alpha",
+    "kind": "talk",
+    "speaker_inventory": "Speaker A ran 40 design reviews in two years and logged which ones ended with a decision.",
+    "topic": "A 30-minute conference talk on why design reviews stall in small product teams"
+  },
+  "kind": "talk",
+  "language": "en",
+  "synthetic": true
+}

@@ -1,0 +1,127 @@
+{
+  "spec": "1.0",
+  "mode": null,
+  "claim": "one claim",
+  "outputs": {
+    "P1": {},
+    "P2": {
+      "inferredFactsUsedInAnyArgument": []
+    },
+    "P3": {
+      "passesBothHalves": true
+    },
+    "P4": {},
+    "P5": {},
+    "P6": {
+      "claim": "one claim"
+    },
+    "P7": {
+      "blocks": []
+    },
+    "P8": {},
+    "P8q": {},
+    "P9": {},
+    "P10": {
+      "findings": []
+    }
+  },
+  "gates": [
+    {
+      "id": "p2-facts",
+      "phase": "P2",
+      "status": "pass",
+      "reason": "no inferred fact is used in an argument"
+    },
+    {
+      "id": "p3-why-now",
+      "phase": "P3",
+      "status": "pass",
+      "reason": "passes both halves"
+    },
+    {
+      "id": "p6-claim",
+      "phase": "P6",
+      "status": "pass",
+      "reason": "no reason given"
+    },
+    {
+      "id": "evidence",
+      "phase": "run",
+      "status": "pass",
+      "reason": "every claim carries a source or marking"
+    }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 2,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+    "runId": "4618a59c24acc09d",
+    "specVersion": "1.0",
+    "implementationVersion": "stub-1.0.0",
+    "phases": [
+      {
+        "id": "P1",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P2",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P3",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P4",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P5",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P6",
+        "status": "ran",
+        "calls": 2
+      },
+      {
+        "id": "P7",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P8",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P8q",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P9",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P10",
+        "status": "ran",
+        "calls": 1
+      }
+    ],
+    "calls": 12,
+    "tokens": null,
+    "cost": null,
+    "durationMs": null,
+    "degradations": []
+  }
+}

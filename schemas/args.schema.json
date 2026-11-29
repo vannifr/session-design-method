@@ -1,0 +1,448 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/sdm/args.schema.json",
+  "title": "SDM args",
+  "description": "Input of one run. Only speakerInventory is expected; P0 is a human answer, never an agent step.",
+  "type": "object",
+  "properties": {
+    "speakerInventory": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "deepExpertise": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "credentialsAndCommunityStanding": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "firstHandStories": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "priorSessionInventory": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "deliveryMethodologyInHabitualUse": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "assetsAndAccess": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "constraints": {
+              "type": "object",
+              "properties": {
+                "productionLanguages": {
+                  "type": "string"
+                },
+                "comprehensionLanguages": {
+                  "type": "string"
+                },
+                "other": {
+                  "type": "string"
+                }
+              }
+            },
+            "businessSituation": {
+              "$ref": "#/$defs/textOrList"
+            },
+            "ipHygiene": {
+              "$ref": "#/$defs/textOrList"
+            }
+          }
+        }
+      ]
+    },
+    "format": {
+      "type": "string"
+    },
+    "conferenceName": {
+      "type": "string"
+    },
+    "cfpText": {
+      "type": "string"
+    },
+    "priorProgrammeText": {
+      "type": "string"
+    },
+    "exerciseInstructionsText": {
+      "type": "string"
+    },
+    "minutePlanDraftText": {
+      "type": "string"
+    },
+    "deckOutlineText": {
+      "type": "string"
+    },
+    "multipleSubmissions": {
+      "type": "boolean"
+    },
+    "hasLiveDemo": {
+      "type": "boolean"
+    },
+    "frozenArtifacts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "title",
+          "abstract",
+          "claim",
+          "minutePlan",
+          "exerciseMaterial"
+        ]
+      }
+    },
+    "existingDraft": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "abstract": {
+          "type": "string"
+        },
+        "personas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "entryState": {
+                "type": "string"
+              },
+              "canNowSentence": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "entryState",
+              "canNowSentence"
+            ]
+          }
+        }
+      }
+    },
+    "language": {
+      "type": "string"
+    },
+    "eventDate": {
+      "type": "string"
+    },
+    "priorRun": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "premortem": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "loadBearing": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "versionRef": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "postDeliveryReport": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "sessionConceptText": {
+      "type": "string"
+    },
+    "evidenceText": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "submission",
+        "delivery",
+        "slice"
+      ]
+    },
+    "depth": {
+      "type": "string",
+      "enum": [
+        "dirt",
+        "cobblestone",
+        "asphalt",
+        "highway"
+      ]
+    },
+    "priorIncrement": {
+      "type": "object"
+    },
+    "cutBlocks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contentMinutes": {
+      "type": "number",
+      "minimum": 1
+    },
+    "slotMinutes": {
+      "type": "number",
+      "minimum": 1
+    },
+    "guard": {
+      "type": "boolean"
+    },
+    "arcText": {
+      "type": "string"
+    },
+    "audienceRoles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "coreSentence": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "evidenceMining": {
+      "oneOf": [
+        {
+          "type": "boolean",
+          "const": true
+        },
+        {
+          "type": "object",
+          "properties": {
+            "purpose": {
+              "type": "string",
+              "enum": [
+                "verify",
+                "discover"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "audienceContext": {
+      "type": "string"
+    },
+    "sourceStatus": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object"
+        }
+      ]
+    },
+    "evidenceGaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3
+    },
+    "approvedSources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidateSources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "libraryRoot": {
+      "type": "string"
+    },
+    "lenses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "autonomous": {
+      "type": "boolean"
+    },
+    "engagement": {
+      "type": "string",
+      "enum": [
+        "booking",
+        "cfp",
+        "none"
+      ]
+    },
+    "pendingYou": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "scene",
+              "figure",
+              "quote",
+              "submit",
+              "money",
+              "positioning",
+              "client-contact",
+              "recording"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "note"
+        ]
+      }
+    },
+    "maxAgents": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "assumptions": {
+      "type": "boolean"
+    },
+    "clientConsulted": {
+      "type": "boolean"
+    },
+    "assumptionResults": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "tested",
+              "refuted"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "evidence"
+        ]
+      }
+    },
+    "conceptRanks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "concept": {
+            "type": "string"
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "blockIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "concept",
+          "rank"
+        ]
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string"
+          },
+          "check": {
+            "type": "string",
+            "enum": [
+              "grep",
+              "lens"
+            ]
+          },
+          "pattern": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "rule",
+          "check"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "textOrList": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    }
+  }
+}

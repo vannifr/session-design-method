@@ -1,0 +1,20 @@
+{
+  "arm": "baseline",
+  "case_id": "delivery-retro-02",
+  "expires": "2027-05-01",
+  "input_sha": "4dd3e509f59c190571dadcffe07b0e956fc07bfc1dace19d4f83a765709c5e4d",
+  "model_id": "claude-sonnet-5-5",
+  "output": "Title: The Pairing Exercise Nobody Did: A Retro on a 60-Minute Workshop\n\nAbstract:\nIn a recent 60-minute workshop, participants skipped the pairing exercise. They did not refuse it. They drifted past it. This session is a retrospective on that moment. Speaker I reconstructs what happened from the facilitation notes, the attendance count (no photos) and the original exercise instructions. Together with the audience, we test three hypotheses: the instructions were unclear, the timing left no room, or the exercise did not serve the participants' goal. You leave with a short checklist for designing pairing exercises that actually get done, and a method for running a blameless delivery retro on your own sessions. Evidence limits: we only have notes and a headcount, so some causes stay hypotheses, and we say so.\n\nOutline (60 min):\n1. 0-5 min. The setup: the workshop, the plan, the pairing exercise as designed. Show the exercise instructions verbatim.\n2. 5-12 min. What the record shows: facilitation notes and the attendance count at the time of the exercise. Mark clearly what is fact and what is guesswork.\n3. 12-25 min. Three hypotheses, in small groups: (a) unclear instructions, (b) timing and energy, (c) misfit with participant goals. Each group names the evidence that would confirm or reject it.\n4. 25-40 min. Facilitator's reading: what Speaker I would change in instructions, framing, time box and fallback (for example, an optional solo path). Audience pushes back.\n5. 40-52 min. Hands-on: rewrite one pairing exercise instruction in pairs, then swap and test it for ambiguity.\n6. 52-58 min. Takeaways: a pairing-exercise design checklist and a blameless retro template.\n7. 58-60 min. Q&A and close.\n\nNotes: The headcount without photos means we cannot prove who skipped the exercise. Present the causes as hypotheses, not findings. Fits Conference Iota's delivery-retro format.\n",
+  "recorded": "2026-11-02",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "claude-opus-5-5"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":0,\"persona_coverage\":0,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":2}",
+    "{\"single_claim_testable\":1,\"persona_coverage\":0,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":2}",
+    "{\"single_claim_testable\":0,\"persona_coverage\":0,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":2}"
+  ],
+  "synthetic": false,
+  "version": "0.0.0"
+}

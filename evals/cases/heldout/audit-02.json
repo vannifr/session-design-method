@@ -1,0 +1,12 @@
+{
+  "id": "audit-02",
+  "input": {
+    "conference": "Conference Kappa",
+    "kind": "audit",
+    "speaker_inventory": "Speaker J supplies the submitted abstract and a list of earlier talks.",
+    "topic": "Audit of an existing proposal titled \"Scaling Culture\" for a 30-minute slot"
+  },
+  "kind": "audit",
+  "language": "en",
+  "synthetic": true
+}

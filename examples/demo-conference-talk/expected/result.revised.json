@@ -1,0 +1,217 @@
+{
+  "spec": "1.0",
+  "mode": "submission",
+  "claim": "An onboarding agreement that expires after one month teaches a remote newcomer more than a handbook does.",
+  "outputs": {
+    "P1": {
+      "topicClusterCounts": "Fictional demo, not real data. [ILLUSTRATIVE] 5 tooling, 4 hiring, 3 culture, 2 management.",
+      "depthLevelObserved": "Mostly introductory.",
+      "languageSplitByFormat": "All English.",
+      "formatTracksAndSlotLengths": "Practitioner track, half-hour talks.",
+      "slotsPerFormat": "[ILLUSTRATIVE] 14 talks.",
+      "titleRegister": "Question-shaped.",
+      "recurringWinningGenres": "Checklists and how-we-did-it stories.",
+      "counterCurrents": "A talk on boring onboarding checklists won a slot.",
+      "lastEditionTheme": "Teams that scale.",
+      "namedLikelyCompetitors": [
+        "Onboarding Checklists That Work (invented)",
+        "Welcoming Remote Hires (invented)",
+        "First Quarter Remotely (invented)"
+      ],
+      "droppableIdea": "A generic list of onboarding tips."
+    },
+    "P2": {
+      "formatsAndDurations": "Half-hour talk.",
+      "languageOptions": "English.",
+      "physicalRequirements": "None stated.",
+      "speakerBenefits": [
+        "Free conference ticket (invented)."
+      ],
+      "absentBenefits": [
+        "No travel budget (invented)."
+      ],
+      "compensation": "None stated.",
+      "freezePoints": "Title and abstract frozen at submission.",
+      "submissionFormFields": [
+        "Title",
+        "Abstract",
+        "Speaker bio"
+      ],
+      "implicitSelectionCriteria": [
+        "Applicable the following Monday."
+      ],
+      "submissionsPerSpeakerPolicy": "Not stated.",
+      "whoseEventItIs": "Invented volunteer committee.",
+      "inferredFactsUsedInAnyArgument": [],
+      "gradedFacts": [
+        {
+          "fact": "half-hour talks in a practitioner track.",
+          "grade": "stated"
+        }
+      ]
+    },
+    "P3": {
+      "couldNotHaveBeenGivenTwoYearsAgo": true,
+      "couldNotHaveBeenGivenTwoYearsAgoReason": "Distributed teams now onboard without any shared office, so unwritten norms no longer transfer.",
+      "willBeCommonKnowledgeInThreeYears": false,
+      "willBeCommonKnowledgeInThreeYearsReason": "Expiring agreements are rare; most teams keep static handbooks.",
+      "passesBothHalves": true,
+      "namedCompetitors": [
+        "Onboarding Checklists That Work (invented)",
+        "Welcoming Remote Hires (invented)"
+      ],
+      "differentiationStatement": "A first-hand pilot of agreements that expire on day 30 unless renewed, with [ILLUSTRATIVE] numbers, where the competing sessions offer static checklists.",
+      "differentiationIsJustDeliveryStyle": false,
+      "formatChoiceJustified": true,
+      "formatChoiceReasoning": "A half-hour talk fits one claim with one pilot story.",
+      "alternativeFormatWorthConsidering": null
+    },
+    "P4": {
+      "personas": [
+        {
+          "name": "Priya Sample, new engineering manager",
+          "entryState": "Inherits a remote team with no written norms.",
+          "privateWorry": "Looks controlling if she adds rules.",
+          "canNowSentence": "I can propose a one-page agreement that the newcomer helps renew."
+        },
+        {
+          "name": "Jordan Placeholder, remote hire in week two",
+          "entryState": "Does not know which questions are welcome.",
+          "privateWorry": "Asks too many questions.",
+          "canNowSentence": "I can name the three norms I want to confirm by the end of the first month."
+        },
+        {
+          "name": "Sam Demo, people-operations lead",
+          "entryState": "Owns a handbook nobody reads.",
+          "privateWorry": "Handbook effort is wasted.",
+          "canNowSentence": "I can replace one static page with an agreement that expires."
+        }
+      ],
+      "emotionalArc": "From mild guilt about skipped norms to relief at a small, renewable habit.",
+      "nonGoals": [
+        "Selling a tool",
+        "Covering all of onboarding"
+      ]
+    },
+    "P5": {
+      "failureModes": [
+        "The pilot numbers are read as proof; they are [ILLUSTRATIVE] only.",
+        "The talk drifts into a general onboarding list."
+      ]
+    },
+    "P6": {
+      "claim": "An onboarding agreement that expires after one month teaches a remote newcomer more than a handbook does."
+    },
+    "P9": {
+      "tenCandidates": [
+        "Agreements That Expire (demo title A)",
+        "Agreements That Expire (demo title B)",
+        "Agreements That Expire (demo title C)",
+        "Agreements That Expire (demo title D)",
+        "Agreements That Expire (demo title E)",
+        "Agreements That Expire (demo title F)",
+        "Agreements That Expire (demo title G)",
+        "Agreements That Expire (demo title H)",
+        "Agreements That Expire (demo title I)",
+        "Agreements That Expire (demo title J)"
+      ],
+      "finalTitle": "Agreements That Expire: A Remote Onboarding Pilot",
+      "abstract": "Fictional demo, not real data. In an invented pilot of [ILLUSTRATIVE] 12 hires, a one-page agreement that lapses after one month cut repeated basic questions from [ILLUSTRATIVE] 22 to [ILLUSTRATIVE] 9 per hire. You leave with a template and a one-month review checklist."
+    },
+    "P10": {
+      "findings": [
+        {
+          "finding": "Title could be shorter.",
+          "source": "Programme committee",
+          "severity": "low",
+          "action": "Optional trim.",
+          "routesToPhase": "P9"
+        }
+      ]
+    }
+  },
+  "gates": [
+    {
+      "id": "p2-facts",
+      "phase": "P2",
+      "status": "pass",
+      "reason": "no inferred fact is used in an argument"
+    },
+    {
+      "id": "p3-why-now",
+      "phase": "P3",
+      "status": "pass",
+      "reason": "passes both halves"
+    },
+    {
+      "id": "p6-claim",
+      "phase": "P6",
+      "status": "pass",
+      "reason": "One clause, and a reasonable expert could disagree."
+    },
+    {
+      "id": "evidence",
+      "phase": "run",
+      "status": "pass",
+      "reason": "every claim carries a source or marking"
+    }
+  ],
+  "decisions": [],
+  "provenance": [],
+  "warnings": [],
+  "revisionRounds": 0,
+  "unresolvedFindings": [],
+  "increment": null,
+  "runReport": {
+    "runId": "027c31bbae13ffff",
+    "specVersion": "1.0",
+    "implementationVersion": "node-runner-0.1.0",
+    "phases": [
+      {
+        "id": "P1",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P2",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P3",
+        "status": "ran",
+        "calls": 2
+      },
+      {
+        "id": "P4",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P5",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P6",
+        "status": "ran",
+        "calls": 2
+      },
+      {
+        "id": "P9",
+        "status": "ran",
+        "calls": 1
+      },
+      {
+        "id": "P10",
+        "status": "ran",
+        "calls": 1
+      }
+    ],
+    "calls": 10,
+    "tokens": null,
+    "cost": null,
+    "durationMs": null,
+    "degradations": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "slice-dirt-01",
+  "input": {
+    "conference": "Conference Gamma",
+    "kind": "slice-dirt",
+    "speaker_inventory": "Speaker C has one incident story with a timeline and two handoff checklists.",
+    "topic": "Fastest viable route through a 20-minute lightning talk on incident handoffs"
+  },
+  "kind": "slice-dirt",
+  "language": "en",
+  "synthetic": true
+}

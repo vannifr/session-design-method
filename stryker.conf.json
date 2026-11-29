@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "command",
+  "commandRunner": {
+    "command": "node scripts/build.js && node --test tests/unit/arc-guard.test.js tests/unit/gates.test.js tests/unit/properties.test.js tests/unit/routing.test.js tests/unit/spec.test.js tests/unit/spec-result.test.js"
+  },
+  "coverageAnalysis": "off",
+  "mutate": [
+    "src/gates/**/*.ts",
+    "src/routing/**/*.ts",
+    "src/spec/**/*.ts"
+  ],
+  "concurrency": 4,
+  "timeoutMS": 30000,
+  "reporters": [
+    "clear-text",
+    "json"
+  ],
+  "jsonReporter": {
+    "fileName": "reports/mutation/mutation.json"
+  },
+  "thresholds": {
+    "high": 80,
+    "low": 60,
+    "break": 80
+  },
+  "ignorePatterns": [
+    "dist",
+    "reports",
+    "docs",
+    "conformance",
+    "export",
+    ".git"
+  ],
+  "tempDirName": "stryker-tmp",
+  "cleanTempDir": true,
+  "mutator": {
+    "excludedMutations": [
+      "StringLiteral"
+    ]
+  }
+}

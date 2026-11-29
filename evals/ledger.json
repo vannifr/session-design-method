@@ -1,0 +1,14 @@
+{
+  "consumed": false,
+  "entries": [],
+  "heldout_case_ids": [
+    "audit-02",
+    "delivery-retro-02",
+    "slice-dirt-02",
+    "talk-02",
+    "workshop-02"
+  ],
+  "sealed": "2026-10-30",
+  "sealed_baseline_prompt_sha": "04ee4d514d39141645ce1f2304d688b2addff178b4662e0aa1f7517398fde486",
+  "sealed_rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f"
+}

@@ -1,0 +1,15 @@
+[
+  {"pattern":"hexagonal-ports","adr":"docs/adr/0001-hexagonal-ports-and-adapters.md","test":"tests/arch/core-ports-only.test.js"},
+  {"pattern":"pure-gates-routing","adr":"docs/adr/0002-pure-gates-and-routing.md","test":"tests/arch/gates-pure.test.js"},
+  {"pattern":"typescript-strict-bundle","adr":"docs/adr/0003-typescript-strict-single-bundle.md","test":"tests/arch/tsc-strict.test.js"},
+  {"pattern":"dependency-rules","adr":"docs/adr/0004-dependency-rules.md","test":"tests/arch/layer-rules.test.js"},
+  {"pattern":"mutation-testing","adr":"docs/adr/0005-mutation-testing.md","test":"tests/arch/mutation-score.test.js"},
+  {"pattern":"property-tests","adr":"docs/adr/0006-property-based-tests.md","test":"conformance/properties/loop-terminates.test.js"},
+  {"pattern":"golden-characterization","adr":"docs/adr/0007-golden-characterization-tests.md","test":"tests/arch/golden-baseline.test.js"},
+  {"pattern":"arch-check","adr":"docs/adr/0008-arch-check-adr-coverage.md","test":"tests/arch-check.test.js"},
+  {"pattern":"licensing","adr":"docs/adr/0009-licensing.md"},
+  {"pattern":"source-extension","adr":"docs/adr/0010-source-file-extension-and-typescript.md"},
+  {"pattern":"vendored-bundle","adr":"docs/adr/0011-vendored-byte-identical-bundle.md"},
+  {"pattern":"phase-modules-run-context","adr":"docs/adr/0012-phase-modules-and-run-context.md","test":"tests/arch/layer-rules.test.js"},
+  {"pattern":"mutation-scope","adr":"docs/adr/0013-mutation-scope.md"}
+]

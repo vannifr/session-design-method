@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this specification or its reference implementation, please cite it as below.
+title: Session Design Method
+type: software
+version: 0.1.0
+license: Apache-2.0
+# Code is Apache-2.0; the specification, schemas and documentation are CC-BY-4.0 (see NOTICE.md).
+repository-code: https://github.com/vannifr/session-design-method
+authors:
+  - alias: vannifr

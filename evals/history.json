@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-10-30",
+    "generator": "fixture-generator-a",
+    "n": 10,
+    "scorer": "fixture-scorer-b",
+    "scores": {
+      "feedback_routed": 3.5,
+      "load_bearing": 3.1333,
+      "no_invented_evidence": 3.7,
+      "persona_coverage": 3.2,
+      "single_claim_testable": 3.3
+    },
+    "version": "0.0.0"
+  }
+]

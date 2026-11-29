@@ -1,0 +1,12 @@
+{
+  "id": "slice-dirt-02",
+  "input": {
+    "conference": "Conference Theta",
+    "kind": "slice-dirt",
+    "speaker_inventory": "Speaker H has a set of twelve past estimates with actual durations.",
+    "topic": "Fastest viable route through a 15-minute talk on estimating with ranges"
+  },
+  "kind": "slice-dirt",
+  "language": "en",
+  "synthetic": true
+}

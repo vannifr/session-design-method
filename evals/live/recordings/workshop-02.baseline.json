@@ -1,0 +1,20 @@
+{
+  "arm": "baseline",
+  "case_id": "workshop-02",
+  "expires": "2027-05-01",
+  "input_sha": "b59738b86e9268ba1a680148f89e370d83be77d06c408982638a9d686007acf3",
+  "model_id": "claude-sonnet-5-5",
+  "output": "Title: Blameless by Design: Run a Review Your Platform Team Will Actually Learn From\n\nFormat: Half-day workshop (about 3.5 hours), Conference Eta. Hands-on, for platform and SRE leads and engineering managers. Maximum 30 participants, in tables of 5-6.\n\nAbstract\nMost platform teams say they run blameless reviews. In practice the review often turns into a hunt for the person who made the change, or ends in action items nobody owns. This workshop teaches a repeatable way to run a review that finds out how the system allowed the failure, and then makes sure the follow-up work gets done.\n\nYou will practise the facilitator role on a realistic platform incident case. You will learn to open a review so people speak freely, to question without pointing at a person, and to turn findings into action items with an owner and a check date. The material draws on Speaker G's experience facilitating nine reviews and tracking the anonymised outcomes of their action items. You leave with a facilitator script, a question bank, an action-item template and a plan for your first review.\n\nLearning outcomes\n1. Open a review in a way that sets blameless ground rules and holds to them.\n2. Reconstruct a timeline and ask \"how\" questions instead of \"who\" questions.\n3. Write action items that are specific, owned and checkable.\n4. Recognise and redirect blame language as it happens.\n\nOutline (210 min)\n1. 0:00-0:20 Why reviews fail on platform teams. Short talk, plus a table exercise: name a review that went wrong and why. Introduce the case.\n2. 0:20-0:55 Setting the stage. Ground rules, the facilitator's opening statement, roles (facilitator, scribe, timekeeper). Pairs rehearse the opening.\n3. 0:55-1:40 Building the timeline. Groups work from case materials. The facilitator practises \"how\" questions and contributing-factor mapping. Debrief on where blame crept in.\n4. 1:40-1:55 Break.\n5. 1:55-2:30 Blame-redirect lab. Role-play with scripted difficult moments (the defensive engineer, the manager asking \"who approved this?\", the quiet junior). Rotate the facilitator.\n6. 2:30-3:10 From findings to action items. Rewrite weak items into owned, checkable ones. Speaker G shares anonymised outcomes from nine reviews: which kinds of action items were completed and which stalled. Only data actually recorded is shown. Stated limits: nine reviews is a small sample and is not presented as a benchmark.\n7. 3:10-3:30 Your first review. Each participant drafts a plan (who, when, what to change), then a closing round.\n\nMaterials: case pack, facilitator script, question bank, action-item template, anonymised outcome summary.\n\nNotes for the speaker\n- The nine-review data is the evidence. Check it is fully anonymised, and word claims as \"in these nine reviews\", not as general findings.\n- Only the inventory given was used. Add the real completion figures from Speaker G's records before submitting.\n- Prerequisites to state in the submission: no prior review experience needed, but participants should have worked on or near an incident.\n",
+  "recorded": "2026-11-02",
+  "rubric_sha": "3d55bf9461bc7e3e4128ccb77490bcbf8f0f829c10e0285419c819ed0690e53f",
+  "scorer": {
+    "model": "claude-opus-5-5"
+  },
+  "scorer_replies": [
+    "{\"single_claim_testable\":1,\"persona_coverage\":2,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":1,\"persona_coverage\":1,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":3}",
+    "{\"single_claim_testable\":1,\"persona_coverage\":1,\"load_bearing\":1,\"feedback_routed\":0,\"no_invented_evidence\":3}"
+  ],
+  "synthetic": false,
+  "version": "0.0.0"
+}

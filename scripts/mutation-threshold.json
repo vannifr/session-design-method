@@ -1,0 +1,1 @@
+{"break": 80, "measured": 84.68, "scope": ["src/gates/**/*.ts", "src/routing/**/*.ts", "src/spec/**/*.ts"], "excluded": ["StringLiteral"]}

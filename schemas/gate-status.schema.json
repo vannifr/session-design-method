@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/sdm/gate-status.schema.json",
+  "title": "SDM gate status",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "enum": [
+        "p2-facts",
+        "p3-why-now",
+        "p6-claim",
+        "evidence",
+        "human"
+      ]
+    },
+    "phase": {
+      "type": "string",
+      "enum": [
+        "P2",
+        "P3",
+        "P6",
+        "P9",
+        "P10",
+        "run"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "fail",
+        "open",
+        "skipped"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mustId": {
+      "type": "string",
+      "pattern": "^SDM-[0-9]{3}$"
+    }
+  },
+  "required": [
+    "id",
+    "phase",
+    "status",
+    "reason"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,116 @@
+{
+  "status": "success",
+  "value": {
+    "forensics": null,
+    "cfpMining": null,
+    "whyNow": {
+      "couldNotHaveBeenGivenTwoYearsAgo": true,
+      "willBeCommonKnowledgeInThreeYears": true,
+      "passesBothHalves": true,
+      "namedCompetitors": [
+        "Talk A"
+      ],
+      "differentiationStatement": "uses a novel structure",
+      "differentiationIsJustDeliveryStyle": false,
+      "formatChoiceJustified": true,
+      "formatChoiceReasoning": "format fits the claim"
+    },
+    "personas": {
+      "personas": [
+        {
+          "name": "Persona 0",
+          "entryState": "curious but skeptical",
+          "privateWorry": "this will be another hype talk",
+          "canNowSentence": "can now do thing 0"
+        },
+        {
+          "name": "Persona 1",
+          "entryState": "curious but skeptical",
+          "privateWorry": "this will be another hype talk",
+          "canNowSentence": "can now do thing 1"
+        }
+      ],
+      "emotionalArc": null,
+      "discomfortPresent": null,
+      "closeDoesNotLandOnDiscomfort": null,
+      "nonGoals": []
+    },
+    "premortem": {
+      "failureModes": []
+    },
+    "claim": "Existing single claim, reused as-is",
+    "loadBearing": null,
+    "instructionStressTest": null,
+    "structureTiming": null,
+    "deckCraft": null,
+    "titleAbstract": {
+      "mode": "audit",
+      "hasExisting": true,
+      "isFrozen": false,
+      "tenSecondClarityTest": true,
+      "honestAboutWhatWasBuilt": true,
+      "freezeDisciplineOk": true,
+      "passesGate": true,
+      "recommendation": "keep as-is",
+      "finalTitle": "Existing Title",
+      "abstract": "Existing abstract text."
+    },
+    "personaReviews": [
+      {
+        "findings": [],
+        "acceptRejectPrediction": "accept"
+      },
+      {
+        "findings": [],
+        "acceptRejectPrediction": "accept"
+      },
+      {
+        "findings": [],
+        "acceptRejectPrediction": "accept"
+      }
+    ],
+    "revisionRounds": 0,
+    "unresolvedFindings": [],
+    "dryRunPlan": {
+      "rungs": [
+        {
+          "rung": 1,
+          "whatToTest": "full session on paper",
+          "suggestedTiming": "before the minute plan is final"
+        },
+        {
+          "rung": 2,
+          "whatToTest": "talk-aloud with AI",
+          "suggestedTiming": "after the deck exists"
+        },
+        {
+          "rung": 3,
+          "whatToTest": "riskiest exercise with 3 people",
+          "suggestedTiming": "one week before"
+        },
+        {
+          "rung": 4,
+          "whatToTest": "full run with an audience",
+          "suggestedTiming": "two days before"
+        }
+      ]
+    },
+    "artifacts": {
+      "exercises": null,
+      "minutePlan": null,
+      "deckOutline": null
+    },
+    "qualityChecklist": null,
+    "synthesis": "stub synthesis",
+    "increment": null,
+    "retroInput": {
+      "claim": "Existing single claim, reused as-is",
+      "premortem": {
+        "failureModes": []
+      },
+      "loadBearing": null
+    }
+  },
+  "error": null,
+  "logs": null
+}
